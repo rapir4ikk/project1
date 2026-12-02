@@ -1,13 +1,19 @@
-﻿#include "Player.h"
-#include <iostream>
-#include <utility>
+#include "Player.h"
 
-void Player::Create(std::unique_ptr<NPC> player)
-{
-    currentCharacter = std::move(player);
-    if (currentCharacter) currentCharacter->Create();
+using namespace std;
+
+void Player::Create(unique_ptr<NPC> character) {
+    currentCharacter = move(character);
 }
-NPC* Player::GetCharacter()
-{
+
+unique_ptr<NPC> Player::GetCharacter() {
+    return move(currentCharacter);
+}
+
+NPC* Player::PeekCharacter() const {
     return currentCharacter.get();
+}
+
+void Player::GetInfo() {
+    currentCharacter->GetInfo();
 }

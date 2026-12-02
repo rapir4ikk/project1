@@ -1,47 +1,65 @@
-﻿#include "Wizard.h"
+#include "Wizard.h"
 #include <iostream>
-#include <utility>
 
-Wizard::Wizard()
-{
+using namespace std;
+
+Wizard::Wizard() {
     damage = 27;
     health = 21;
     armor = 10;
 }
-Wizard::Wizard(std::string name, unsigned int lvl)
-{
-    this->name = std::move(name);
-    for (unsigned int i = 1; i < lvl; ++i) LvlUp();
-    this->lvl = static_cast<short>(lvl);
+
+Wizard::Wizard(string name, unsigned int lvl) {
+    this->name = move(name);
+    for (size_t i = 0; i < lvl - 1; i++) {
+        LvlUp();
+    }
+    this->lvl = lvl;
 }
-void Wizard::Create()
-{
-    std::cout << "Вы создали мага\nЗадайте имя игрока\n";
-    std::cin >> name;
+
+void Wizard::Create() {
+    cout << "Вы создали Мага\nЗадайте имя игрока: ";
+    cin >> name;
+
     GetInfo();
     LearnSpell();
 }
-void Wizard::GetInfo()
-{
+
+void Wizard::GetInfo() {
     NPC::GetInfo();
-    std::cout << "Интеллект: " << intellect << std::endl;
+    cout << "Интеллект: " << intellect << endl;
 }
-void Wizard::LearnSpell()
-{
+
+void Wizard::LearnSpell() {
     Spell spell;
     spell.damage = 1;
     spell.name = "Вспышка";
     spells.push_back(spell);
-    std::cout << name << " изучил заклинание " << spells[0].name << std::endl;
-    std::cout << "Добавка к урону = " << spells[0].damage << std::endl;
+
+    cout << name << " Изучил заклинение " << spells[0].name << endl;
+    cout << "Добавка к урона = " << spells[0].damage << endl;
 }
-void Wizard::Recalculate()
-{
-    damage += static_cast<unsigned int>(1 + lvl * intellect * 0.1);
-    health += static_cast<unsigned int>(1 + lvl * intellect * 0.1);
-    armor += static_cast<unsigned int>(1 + lvl * intellect * 0.1);
+
+void Wizard::Recalculate() {
+    damage += (1 + lvl * intellect * 0.1);
+    health += (1 + lvl * intellect * 0.1);
+    armor += (1 + lvl * intellect * 0.1);
 }
-Wizard::~Wizard()
-{
-    std::cout << name << " испускает дух" << std::endl;
+
+Wizard::~Wizard() {
+}
+
+void Wizard::SayDeath() {
+    cout << name << " испускает дух\n";
+}
+
+const char* Wizard::GetClassName() const {
+    return "Wizard";
+}
+
+void Wizard::SetEquipmentQuality(WeaponQuality quality) {
+    if (spells.empty())
+        LearnSpell();
+    spells.front().quality = quality;
+    NPC::SetEquipmentQuality(quality);
 }

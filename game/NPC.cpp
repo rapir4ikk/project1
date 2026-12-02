@@ -1,51 +1,78 @@
-﻿#include"NPC.h"
+#include "NPC.h"
 #include <iostream>
-#include <vector>
-#include <utility>
-#include <algorithm>
-#include <memory>
 
 using namespace std;
-unsigned int NPC::GetDamage() //геттер
+
+NPC::~NPC() = default;
+
+void NPC::SayDeath() {
+    cout << name << " погибает\n";
+}
+
+const char* NPC::GetClassName() const {
+    return "NPC";
+}
+
+const char* NPC::GetName() const {
+    return name.c_str();
+}
+
+void NPC::SetEquipmentQuality(WeaponQuality quality) {
+    equipmentQuality = quality;
+    damage += QualityBonus(quality);
+}
+
+WeaponQuality NPC::GetEquipmentQuality() const {
+    return equipmentQuality;
+}
+
+unsigned int NPC::GetDamage() const   // геттер
 {
     return damage;
-};
-unsigned int NPC::GetHealth()
-{
-    return health;
-};
-void NPC::SetHealth(unsigned int health) //сеттер
+}
+
+unsigned int NPC::GetHealth() const { return health; }
+
+short NPC::GetLevel() const { return lvl; }
+
+unsigned int NPC::GetArmor() const { return armor; }
+
+void NPC::SetHealth(unsigned int health)   // сеттер
 {
     this->health = health;
-};
- void NPC::GetInfo()
-{
+}
+
+void NPC::GetInfo() {
     cout << "Имя: " << name << endl;
     cout << "Здоровье: " << health << endl;
     cout << "Урон: " << damage << endl;
     cout << "Уровень: " << lvl << endl;
     cout << "Броня: " << armor << endl;
-};
+}
 
- void NPC::Create() //создать нпс нельзя поэтому он виртуальный и весь класс тоже
+void NPC::Create()   // создать нпс нельзя поэтому он виртуальный и весь класс тоже
 {
+}
 
-};
-void NPC::LvlUp()
-{
+void NPC::LvlUp() {
     lvl += 1;
-    cout << name << " повысил уровень персонажа " << endl;
+    cout << name << " повысил уровень персонажа\n";
     Recalculate();
-};
-void NPC::Recalculate() // кастомизировать для война и вошебника зависимости от интеллекта/силы
+}
+
+void NPC::Recalculate()   // кастомизировать для война и волшебника зависимости от интеллекта/силы
 {
     damage += (1 + lvl * 0.1);
     health += (1 + lvl * 0.1);
     armor += (1 + lvl * 0.1);
-};
-void TakeDamage(NPC* npc, unsigned int damage)
-{
-    npc->health -= damage;
-    cout << "Вы получили " << damage << " едениц урона ";
-    cout << " Текущее здоровье = " << npc->health;
 }
+
+// можно использовать даже private поля класса NPC, так как функция TakeDamage является дружественной к классу NPC
+// (Нарушает инкапсуляцию, но иногда это необходимо)
+void takeDamage(unique_ptr<NPC> npc, unsigned int damage) {
+    npc->health -= damage;
+    cout << "Вы получили " << damage << " единиц урона" << endl;
+    cout << "Текущее здоровье = " << npc->health << endl;
+    npc->SayDeath();
+}
+

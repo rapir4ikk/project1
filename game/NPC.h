@@ -1,34 +1,45 @@
-#pragma once
-#include<string>
+#ifndef ABRACADABRA_NPC_H
+#define ABRACADABRA_NPC_H
 
-class NPC
-{
+#include <memory>
+#include <string>
+#include "WeaponQuality.h"
+
+using namespace std;
+
+class NPC {
 protected:
-    std::string name{ "npc" };
-    unsigned int damage{ 2 };
-    unsigned int health{ 10 };
+    string name {"npc"};
+    unsigned int damage {2};
+    unsigned int health {10};
     short lvl = 1;
     unsigned int armor = 5;
+    WeaponQuality equipmentQuality {WeaponQuality::Common};
 
 private:
     bool isEnemy = true;
 
 public:
-    unsigned int GetDamage();//геттер
-   
-    unsigned int GetHealth();
-    void SetHealth(unsigned int health); //сеттер
+    unsigned int GetDamage() const;
+    unsigned int GetHealth() const;
+    short GetLevel() const;
+    unsigned int GetArmor() const;
+    void SetHealth(unsigned int health);
     virtual void GetInfo();
-   
-
-    virtual void Create(); //создать нпс нельзя поэтому он виртуальный и весь класс тоже
-    
+    virtual void Create();
+    virtual void SayDeath();
+    virtual const char* GetClassName() const;
+    const char* GetName() const;
+    virtual void SetEquipmentQuality(WeaponQuality quality);
+    WeaponQuality GetEquipmentQuality() const;
     void LvlUp();
-   
-    void Recalculate(); // кастомизировать для война и вошебника зависимости от интеллекта/силы
-    
+    void Recalculate();
 
-    friend void TakeDamage(NPC* npc, unsigned int damage);
+    friend void takeDamage(unique_ptr<NPC> npc, unsigned int damage);
 
-    virtual ~NPC() = default;
+    virtual ~NPC();
 };
+
+void takeDamage(unique_ptr<NPC> npc, unsigned int damage);
+
+#endif //ABRACADABRA_NPC_H

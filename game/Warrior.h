@@ -1,20 +1,31 @@
-#pragma once
+#ifndef ABRACADABRA_WARRIOR_H
+#define ABRACADABRA_WARRIOR_H
+
 #include "NPC.h"
 #include "Weapon.h"
-#include <vector>
 #include <string>
+#include <vector>
 
-class Warrior : virtual public NPC
-{
+using namespace std;
+
+class Warrior : virtual public NPC {
 protected:
-    short strenght{21};
-    std::vector<Weapon> weapons;
+    short strenght {21};
+    vector<Weapon> weapons;
+
 public:
     Warrior();
-    Warrior(std::string name, unsigned int lvl = 1);
+    Warrior(string name, unsigned int lvl = 1);
+
     void Create() override;
     void GetInfo() override;
+    void SayDeath() override;
+    const char* GetClassName() const override;
+    void SetEquipmentQuality(WeaponQuality quality) override;
     void GetWeapon();
     void Recalculate();
+
     ~Warrior() override;
 };
+
+#endif //ABRACADABRA_WARRIOR_H

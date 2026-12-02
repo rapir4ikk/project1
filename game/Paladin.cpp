@@ -1,28 +1,52 @@
-﻿#include "Paladin.h"
+#include "Paladin.h"
+#include <utility>
 #include <iostream>
 
-Paladin::Paladin()
-{
+using namespace std;
+
+Paladin::Paladin() {
     intellect = 25;
     strenght = 19;
     health = 25;
     damage = 25;
 }
-void Paladin::Create()
-{
-    std::cout << "Вы создали паладина\nЗадайте имя игрока\n";
-    std::cin >> name;
+
+Paladin::Paladin(string name) : Paladin() {
+    this->name = move(name);
+}
+
+void Paladin::Create() {
+    cout << "Вы создали Паладина\nЗадайте имя игрока: ";
+    cin >> name;
+
     GetInfo();
     LearnSpell();
     GetWeapon();
 }
-void Paladin::GetInfo()
-{
+
+void Paladin::GetInfo() {
     NPC::GetInfo();
-    std::cout << "Сила: " << strenght << std::endl;
-    std::cout << "Интеллект: " << intellect << std::endl;
+    cout << "Сила: " << strenght << endl;
+    cout << "Интеллект: " << intellect << endl;
 }
-Paladin::~Paladin()
-{
-    std::cout << "Отправляется к праотцам" << std::endl;
+
+Paladin::~Paladin() {
+}
+
+void Paladin::SayDeath() {
+    cout << name << " отправляется к праотцам\n";
+}
+
+const char* Paladin::GetClassName() const {
+    return "Paladin";
+}
+
+void Paladin::SetEquipmentQuality(WeaponQuality quality) {
+    if (weapons.empty())
+        GetWeapon();
+    if (spells.empty())
+        LearnSpell();
+    weapons.front().quality = quality;
+    spells.front().quality = quality;
+    NPC::SetEquipmentQuality(quality);
 }
