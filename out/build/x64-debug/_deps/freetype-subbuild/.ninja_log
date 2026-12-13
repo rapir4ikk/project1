@@ -1,0 +1,21 @@
+# ninja log v7
+2	65	8186140567845261	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	b91586a8a99409af
+2	65	8186140567845261	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	b91586a8a99409af
+66	47708	8186141044271499	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	f51a6bc3fb76cfe8
+66	47708	8186141044271499	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	f51a6bc3fb76cfe8
+47709	47906	8186141044346586	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	29b63ea2de0092f7
+47709	47906	8186141044346586	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	29b63ea2de0092f7
+47906	47976	8186141046961792	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	13478633e5921aef
+47906	47976	8186141046961792	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	13478633e5921aef
+47976	48034	8186141047536147	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	34994c3266b94304
+47976	48034	8186141047536147	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	34994c3266b94304
+48034	48092	8186141048116559	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	9138ea0401d724ff
+48034	48092	8186141048116559	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	9138ea0401d724ff
+48093	48150	8186141048690570	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	642dcc8e397cff3c
+48093	48150	8186141048690570	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	642dcc8e397cff3c
+48150	48208	8186141049277378	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	941b20c791a3ee3c
+48150	48208	8186141049277378	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	941b20c791a3ee3c
+48208	48285	8186141050040001	CMakeFiles/freetype-populate-complete	ac6a57eff51b1f7
+48208	48285	8186141050040001	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	ac6a57eff51b1f7
+48208	48285	8186141050040001	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	ac6a57eff51b1f7
+48208	48285	8186141050040001	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	ac6a57eff51b1f7

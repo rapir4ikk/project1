@@ -1,5 +1,9 @@
-﻿#include "Warrior.h"
+#include "Warrior.h"
+#include <algorithm>
+#include <iomanip>
 #include <iostream>
+#include <istream>
+#include <ostream>
 #include <utility>
 
 Warrior::Warrior()
@@ -7,41 +11,98 @@ Warrior::Warrior()
     damage = 20;
     health = 30;
     armor = 15;
-}
-Warrior::Warrior(std::string name, unsigned int lvl)
-{
-    this->name = std::move(name);
-    for (unsigned int i = 1; i < lvl; ++i) LvlUp();
-    this->lvl = static_cast<short>(lvl);
-}
-void Warrior::Create()
-{
-    std::cout << "Вы создали воина\nЗадайте имя игрока\n";
-    std::cin >> name;
-    GetInfo();
     GetWeapon();
 }
-void Warrior::GetInfo()
+
+Warrior::Warrior(std::string value, unsigned int level) : Warrior()
+{
+    name = std::move(value);
+    for (unsigned int i = 1; i < level; ++i) LvlUp();
+}
+
+const char* Warrior::GetClassName() const { return "Warrior"; }
+PlayerClass Warrior::GetClass() const { return PlayerClass::Warrior; }
+
+void Warrior::GetInfo() const
 {
     NPC::GetInfo();
-    std::cout << "Сила " << strenght << std::endl;
+    std::cout << "Сила: " << strenght << '\n';
+    for (const Weapon& weapon : weapons)
+        std::cout << "Оружие: " << weapon.name << ", урон: " << weapon.damage
+                  << ", качество: " << static_cast<int>(weapon.quality) << '\n';
 }
-void Warrior::GetWeapon()
+
+Weapon& Warrior::GetWeapon()
 {
-    Weapon weapon;
-    weapon.damage = 1;
-    weapon.name = "Кулаки";
-    weapons.push_back(weapon);
-    std::cout << name << " взял в руки оружие " << weapons[0].name << std::endl;
-    std::cout << "Добавка к урону = " << weapons[0].damage << std::endl;
+    if (weapons.empty())
+    {
+        Weapon weapon;
+        weapon.name = "Кулаки";
+        weapon.damage = 1;
+        weapons.push_back(weapon);
+    }
+    return weapons.back();
 }
+
+void Warrior::AddWeapon(const Weapon& weapon) { weapons.push_back(weapon); }
+
 void Warrior::Recalculate()
 {
-    damage += static_cast<unsigned int>(1 + lvl * strenght * 0.1);
-    health += static_cast<unsigned int>(1 + lvl * strenght * 0.1);
-    armor += static_cast<unsigned int>(1 + lvl * strenght * 0.1);
+    const unsigned int bonus = 1 + static_cast<unsigned int>(lvl * strenght * 0.1);
+    damage += bonus;
+    health += bonus;
+    armor += bonus;
 }
-Warrior::~Warrior()
+
+void Warrior::SetEquipmentQuality(WeaponQuality quality)
 {
-    std::cout << name << " пал смертью храбрых" << std::endl;
+    GetWeapon().quality = quality;
+    GetWeapon().damage += QualityBonus(quality);
+}
+
+void Warrior::SortWeapons()
+{
+    std::sort(weapons.begin(), weapons.end());
+}
+
+const Weapon* Warrior::BestWeapon() const
+{
+    if (weapons.empty()) return nullptr;
+    return &*std::max_element(weapons.begin(), weapons.end());
+}
+
+void Warrior::SaveWarrior(std::ostream& out) const
+{
+    out << strenght << '\n' << weapons.size() << '\n';
+    for (const Weapon& weapon : weapons)
+        out << std::quoted(weapon.name) << ' ' << weapon.damage << ' '
+            << static_cast<int>(weapon.quality) << '\n';
+}
+
+bool Warrior::LoadWarrior(std::istream& in)
+{
+    std::size_t count = 0;
+    if (!(in >> strenght >> count) || count > 1000) return false;
+    weapons.clear();
+    for (std::size_t i = 0; i < count; ++i)
+    {
+        Weapon weapon;
+        int quality = 0;
+        if (!(in >> std::quoted(weapon.name) >> weapon.damage >> quality)) return false;
+        if (quality < 1 || quality > 5) return false;
+        weapon.quality = static_cast<WeaponQuality>(quality);
+        weapons.push_back(weapon);
+    }
+    return true;
+}
+
+void Warrior::Save(std::ostream& out) const
+{
+    NPC::Save(out);
+    SaveWarrior(out);
+}
+
+bool Warrior::Load(std::istream& in)
+{
+    return NPC::Load(in) && LoadWarrior(in);
 }

@@ -1,0 +1,21 @@
+# ninja log v7
+3	62	8186141054190294	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	6fa9c00cb160fc04
+3	62	8186141054190294	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	6fa9c00cb160fc04
+62	3209	8186141085642649	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	3c8c8970b4fb9eed
+62	3209	8186141085642649	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	3c8c8970b4fb9eed
+3209	3406	8186141085717710	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	2129ca45f6b5a4de
+3209	3406	8186141085717710	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	2129ca45f6b5a4de
+3406	3476	8186141088328017	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	468ec50f44083a10
+3406	3476	8186141088328017	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	468ec50f44083a10
+3476	3534	8186141088901331	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	ff25a863b857f267
+3476	3534	8186141088901331	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	ff25a863b857f267
+3534	3591	8186141089481614	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	734659a64a370c75
+3534	3591	8186141089481614	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	734659a64a370c75
+3592	3649	8186141090066090	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	8aa0e7b7cba7086f
+3592	3649	8186141090066090	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	8aa0e7b7cba7086f
+3649	3707	8186141090640717	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	f237d006d8ff5611
+3649	3707	8186141090640717	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	f237d006d8ff5611
+3707	3785	8186141091420979	CMakeFiles/ogg-populate-complete	b9d9a040528765f1
+3707	3785	8186141091420979	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	b9d9a040528765f1
+3707	3785	8186141091420979	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	b9d9a040528765f1
+3707	3785	8186141091420979	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	b9d9a040528765f1

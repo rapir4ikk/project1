@@ -1,0 +1,93 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"out/build/x64-debug/_deps/imgui_sfml-src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 125,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 133,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"_deps/imgui_sfml-build/ImGui-SFML.lib"
+			],
+			"targetId" : "ImGui-SFML::@5dcbd207bb8c64423a0c",
+			"targetIndex" : 2,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include",
+			"paths" : 
+			[
+				"out/build/x64-debug/_deps/imgui_sfml-src/imgui-SFML.h",
+				"out/build/x64-debug/_deps/imgui_sfml-src/imgui-SFML_export.h",
+				"out/build/x64-debug/_deps/imgui-src/imconfig.h",
+				"out/build/x64-debug/_deps/imgui-src/imgui.h",
+				"out/build/x64-debug/_deps/imgui-src/imgui_internal.h",
+				"out/build/x64-debug/_deps/imgui-src/imstb_rectpack.h",
+				"out/build/x64-debug/_deps/imgui-src/imstb_textedit.h",
+				"out/build/x64-debug/_deps/imgui-src/imstb_truetype.h",
+				"out/build/x64-debug/_deps/imgui-src/misc/cpp/imgui_stdlib.h",
+				"out/build/x64-debug/_deps/imgui_sfml-src/imconfig-SFML.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/ImGui-SFML",
+			"exportName" : "ImGui-SFML",
+			"exportTargets" : 
+			[
+				{
+					"id" : "ImGui-SFML::@5dcbd207bb8c64423a0c",
+					"index" : 2
+				}
+			],
+			"paths" : 
+			[
+				"_deps/imgui_sfml-build/CMakeFiles/Export/761a6a4c7704629aea6d1d08969b2ac8/ImGui-SFMLConfig.cmake"
+			],
+			"type" : "export"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/imgui_sfml-build",
+		"source" : "out/build/x64-debug/_deps/imgui_sfml-src"
+	}
+}

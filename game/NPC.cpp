@@ -1,51 +1,68 @@
-﻿#include"NPC.h"
-#include <iostream>
-#include <vector>
-#include <utility>
+#include "NPC.h"
 #include <algorithm>
-#include <memory>
+#include <iomanip>
+#include <iostream>
+#include <istream>
+#include <ostream>
 
-using namespace std;
-unsigned int NPC::GetDamage() //геттер
-{
-    return damage;
-};
-unsigned int NPC::GetHealth()
-{
-    return health;
-};
-void NPC::SetHealth(unsigned int health) //сеттер
-{
-    this->health = health;
-};
- void NPC::GetInfo()
-{
-    cout << "Имя: " << name << endl;
-    cout << "Здоровье: " << health << endl;
-    cout << "Урон: " << damage << endl;
-    cout << "Уровень: " << lvl << endl;
-    cout << "Броня: " << armor << endl;
-};
+unsigned int NPC::GetDamage() const { return damage; }
+unsigned int NPC::GetHealth() const { return health; }
+unsigned int NPC::GetArmor() const { return armor; }
+short NPC::GetLevel() const { return lvl; }
+const std::string& NPC::GetName() const { return name; }
+const char* NPC::GetClassName() const { return "NPC"; }
+void NPC::SetName(const std::string& value) { name = value; }
+void NPC::SetHealth(unsigned int value) { health = value; }
 
- void NPC::Create() //создать нпс нельзя поэтому он виртуальный и весь класс тоже
+void NPC::GetInfo() const
 {
+    std::cout << "Имя: " << name << '\n'
+              << "Здоровье: " << health << '\n'
+              << "Урон: " << damage << '\n'
+              << "Уровень: " << lvl << '\n'
+              << "Броня: " << armor << '\n';
+}
 
-};
+void NPC::Create() {}
+
 void NPC::LvlUp()
 {
-    lvl += 1;
-    cout << name << " повысил уровень персонажа " << endl;
+    ++lvl;
     Recalculate();
-};
-void NPC::Recalculate() // кастомизировать для война и вошебника зависимости от интеллекта/силы
+}
+
+void NPC::Recalculate()
 {
-    damage += (1 + lvl * 0.1);
-    health += (1 + lvl * 0.1);
-    armor += (1 + lvl * 0.1);
-};
-void TakeDamage(NPC* npc, unsigned int damage)
+    damage += 1 + static_cast<unsigned int>(lvl * 0.1);
+    health += 1 + static_cast<unsigned int>(lvl * 0.1);
+    armor += 1 + static_cast<unsigned int>(lvl * 0.1);
+}
+
+void NPC::SetEquipmentQuality(WeaponQuality) {}
+PlayerClass NPC::GetClass() const { return PlayerClass::none; }
+
+void NPC::Save(std::ostream& out) const
 {
-    npc->health -= damage;
-    cout << "Вы получили " << damage << " едениц урона ";
-    cout << " Текущее здоровье = " << npc->health;
+    out << std::quoted(name) << '\n' << lvl << '\n' << health << '\n'
+        << damage << '\n' << armor << '\n' << isEnemy << '\n';
+}
+
+bool NPC::Load(std::istream& in)
+{
+    return static_cast<bool>(in >> std::quoted(name) >> lvl >> health >> damage >> armor >> isEnemy);
+}
+
+bool NPC::operator==(const NPC& other) const { return lvl == other.lvl; }
+bool NPC::operator!=(const NPC& other) const { return !(*this == other); }
+bool NPC::operator<(const NPC& other) const { return lvl < other.lvl; }
+bool NPC::operator>(const NPC& other) const { return other < *this; }
+bool NPC::operator<=(const NPC& other) const { return !(other < *this); }
+bool NPC::operator>=(const NPC& other) const { return !(*this < other); }
+
+void TakeDamage(NPC* npc, unsigned int value)
+{
+    if (!npc) return;
+    npc->SetHealth(value >= npc->GetHealth() ? 0 : npc->GetHealth() - value);
+    std::cout << "Получено урона: " << value
+              << ". Осталось здоровья: " << npc->GetHealth() << '\n';
 }

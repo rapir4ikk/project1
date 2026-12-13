@@ -1,0 +1,21 @@
+# ninja log v7
+3	65	8186141174447830	flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	ba27b4205607aaaf
+3	65	8186141174447830	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	ba27b4205607aaaf
+66	8582	8186141259614210	flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	33694af2842c8cdd
+66	8582	8186141259614210	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	33694af2842c8cdd
+8583	8789	8186141259679344	flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	e42a357faeeba84c
+8583	8789	8186141259679344	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	e42a357faeeba84c
+8789	8869	8186141262479044	flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	3206c7c1f7371b49
+8789	8869	8186141262479044	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	3206c7c1f7371b49
+8869	8931	8186141263096065	flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	5f8598c115789f8b
+8869	8931	8186141263096065	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	5f8598c115789f8b
+8931	8996	8186141263759636	flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	89c5ba52f15f8a7e
+8931	8996	8186141263759636	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	89c5ba52f15f8a7e
+8997	9057	8186141264363103	flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	efbe9c011b8e42db
+8997	9057	8186141264363103	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	efbe9c011b8e42db
+9057	9122	8186141265009346	flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	117f05fffd08a6bd
+9057	9122	8186141265009346	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	117f05fffd08a6bd
+9122	9213	8186141265918930	CMakeFiles/flac-populate-complete	1ccb786894e9ea81
+9122	9213	8186141265918930	flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	1ccb786894e9ea81
+9122	9213	8186141265918930	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete	1ccb786894e9ea81
+9122	9213	8186141265918930	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	1ccb786894e9ea81

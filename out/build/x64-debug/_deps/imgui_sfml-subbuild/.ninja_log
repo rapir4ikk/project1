@@ -1,0 +1,21 @@
+# ninja log v7
+3	65	8186141476002298	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-mkdir	1c3e69d8e4f0fa3c
+3	65	8186141476002298	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-mkdir	1c3e69d8e4f0fa3c
+66	2397	8186141499333537	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-download	ea392da361435c8b
+66	2397	8186141499333537	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-download	ea392da361435c8b
+2397	2601	8186141499396155	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-update	695cf040b35c08b2
+2397	2601	8186141499396155	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-update	695cf040b35c08b2
+2601	2660	8186141501969279	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-patch	996ee39d1e404e71
+2601	2660	8186141501969279	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-patch	996ee39d1e404e71
+2660	2720	8186141502565587	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-configure	87306c51c722c15f
+2660	2720	8186141502565587	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-configure	87306c51c722c15f
+2720	2784	8186141503206213	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-build	781ec690fa959db0
+2720	2784	8186141503206213	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-build	781ec690fa959db0
+2784	2843	8186141503787856	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-install	c05ddd03a8c1257d
+2784	2843	8186141503787856	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-install	c05ddd03a8c1257d
+2843	2899	8186141504364575	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-test	561aca346b97d7b8
+2843	2899	8186141504364575	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-test	561aca346b97d7b8
+2899	2978	8186141505147257	CMakeFiles/imgui_sfml-populate-complete	aeb39507c0ec01a2
+2899	2978	8186141505147257	imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-done	aeb39507c0ec01a2
+2899	2978	8186141505147257	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/CMakeFiles/imgui_sfml-populate-complete	aeb39507c0ec01a2
+2899	2978	8186141505147257	C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-done	aeb39507c0ec01a2

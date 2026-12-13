@@ -6,7 +6,11 @@ class Paladin : public Warrior, public Wizard
 {
 public:
     Paladin();
-    void Create() override;
-    void GetInfo() override;
-    ~Paladin() override;
+    const char* GetClassName() const override;
+    PlayerClass GetClass() const override;
+    void GetInfo() const override;
+    void Recalculate() override;
+    void SetEquipmentQuality(WeaponQuality quality) override;
+    void Save(std::ostream& out) const override;
+    bool Load(std::istream& in) override;
 };

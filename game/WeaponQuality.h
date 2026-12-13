@@ -1,12 +1,13 @@
-
+#pragma once
 
 enum class WeaponQuality
 {
-    Common,
-    Uncommon,
-    Rare,
-    Epic,
-    Legendary
+    none = 0,
+    Common = 1,
+    Uncommon = 2,
+    Rare = 3,
+    Epic = 4,
+    Legendary = 5
 };
 
 inline unsigned int QualityBonus(WeaponQuality quality)
@@ -17,9 +18,6 @@ inline unsigned int QualityBonus(WeaponQuality quality)
     case WeaponQuality::Rare: return 5;
     case WeaponQuality::Epic: return 10;
     case WeaponQuality::Legendary: return 20;
-    case WeaponQuality::Common: return 0;
+    default: return 0;
     }
-    return 0;
 }
-
-
