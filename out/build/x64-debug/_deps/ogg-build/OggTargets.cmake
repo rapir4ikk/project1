@@ -50,14 +50,14 @@ unset(_cmake_expected_targets)
 add_library(Ogg::ogg STATIC IMPORTED)
 
 set_target_properties(Ogg::ogg PROPERTIES
-  INTERFACE_INCLUDE_DIRECTORIES "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-src/include;C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-build/include"
+  INTERFACE_INCLUDE_DIRECTORIES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-src/include;C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-build/include"
 )
 
 # Import target "Ogg::ogg" for configuration "Debug"
 set_property(TARGET Ogg::ogg APPEND PROPERTY IMPORTED_CONFIGURATIONS DEBUG)
 set_target_properties(Ogg::ogg PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_DEBUG "C"
-  IMPORTED_LOCATION_DEBUG "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/lib/oggd.lib"
+  IMPORTED_LOCATION_DEBUG "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/lib/oggd.lib"
   )
 
 # This file does not depend on other imported targets which have

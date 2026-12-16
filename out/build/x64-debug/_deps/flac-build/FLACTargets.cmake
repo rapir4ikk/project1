@@ -51,7 +51,7 @@ add_library(FLAC::FLAC STATIC IMPORTED)
 
 set_target_properties(FLAC::FLAC PROPERTIES
   INTERFACE_COMPILE_DEFINITIONS "\$<\$<NOT:\$<BOOL:OFF>>:FLAC__NO_DLL>"
-  INTERFACE_INCLUDE_DIRECTORIES "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-src/include"
+  INTERFACE_INCLUDE_DIRECTORIES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-src/include"
   INTERFACE_LINK_LIBRARIES "\$<\$<BOOL:>:m>;Ogg::ogg"
 )
 
@@ -59,7 +59,7 @@ set_target_properties(FLAC::FLAC PROPERTIES
 set_property(TARGET FLAC::FLAC APPEND PROPERTY IMPORTED_CONFIGURATIONS DEBUG)
 set_target_properties(FLAC::FLAC PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_DEBUG "C;RC"
-  IMPORTED_LOCATION_DEBUG "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/lib/FLACd.lib"
+  IMPORTED_LOCATION_DEBUG "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/lib/FLACd.lib"
   )
 
 # Make sure the targets which have been exported in some other

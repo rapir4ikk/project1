@@ -4,6 +4,8 @@
 #include "PlayerClass.h"
 #include "WeaponQuality.h"
 
+class GameEvents;
+
 class NPC
 {
 protected:
@@ -28,7 +30,7 @@ public:
 
     virtual void GetInfo() const;
     virtual void Create();
-    void LvlUp();
+    void LvlUp(GameEvents& events);
     virtual void Recalculate();
     virtual void SetEquipmentQuality(WeaponQuality quality);
     virtual PlayerClass GetClass() const;

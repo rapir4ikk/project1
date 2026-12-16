@@ -18,18 +18,18 @@ project(ogg-populate NONE)
 
 # Pass through things we've already detected in the main project to avoid
 # paying the cost of redetecting them again in ExternalProject_Add()
-set(GIT_EXECUTABLE [==[C:/Program Files/Git/cmd/git.exe]==])
-set(Git_VERSION [==[2.56.0.windows.2]==])
+set(GIT_EXECUTABLE [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe]==])
+set(Git_VERSION [==[2.56.0.windows.4]==])
 set_property(GLOBAL PROPERTY _CMAKE_FindGit_GIT_EXECUTABLE_VERSION
-  [==[C:/Program Files/Git/cmd/git.exe;2.56.0.windows.2]==]
+  [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe;2.56.0.windows.4]==]
 )
 
 
 include(ExternalProject)
 ExternalProject_Add(ogg-populate
-                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/ogg.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v1.3.5" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DOGG_DIR=C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-src" "-P" "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-src/tools/ogg/PatchOgg.cmake"
-                    SOURCE_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-src"
-                    BINARY_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-build"
+                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/ogg.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v1.3.5" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DOGG_DIR=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-src" "-P" "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-src/tools/ogg/PatchOgg.cmake"
+                    SOURCE_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-src"
+                    BINARY_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

@@ -1,8 +1,8 @@
-# Install script for directory: C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-src/src/libFLAC
+# Install script for directory: C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-src/src/libFLAC
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Users/User/Desktop/Project1/out/install/x64-debug")
+  set(CMAKE_INSTALL_PREFIX "C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -33,12 +33,12 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/lib/FLACd.lib")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/lib/FLACd.lib")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-build/src/libFLAC/install_local_manifest.txt"
+  file(WRITE "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/src/libFLAC/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

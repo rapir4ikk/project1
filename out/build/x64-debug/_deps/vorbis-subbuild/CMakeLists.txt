@@ -18,18 +18,18 @@ project(vorbis-populate NONE)
 
 # Pass through things we've already detected in the main project to avoid
 # paying the cost of redetecting them again in ExternalProject_Add()
-set(GIT_EXECUTABLE [==[C:/Program Files/Git/cmd/git.exe]==])
-set(Git_VERSION [==[2.56.0.windows.2]==])
+set(GIT_EXECUTABLE [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe]==])
+set(Git_VERSION [==[2.56.0.windows.4]==])
 set_property(GLOBAL PROPERTY _CMAKE_FindGit_GIT_EXECUTABLE_VERSION
-  [==[C:/Program Files/Git/cmd/git.exe;2.56.0.windows.2]==]
+  [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe;2.56.0.windows.4]==]
 )
 
 
 include(ExternalProject)
 ExternalProject_Add(vorbis-populate
-                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/vorbis.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v1.3.7" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DVORBIS_DIR=C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-src" "-P" "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-src/tools/vorbis/PatchVorbis.cmake"
-                    SOURCE_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-src"
-                    BINARY_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-build"
+                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/vorbis.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v1.3.7" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DVORBIS_DIR=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-src" "-P" "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-src/tools/vorbis/PatchVorbis.cmake"
+                    SOURCE_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-src"
+                    BINARY_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

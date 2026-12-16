@@ -18,18 +18,18 @@ project(imgui_sfml-populate NONE)
 
 # Pass through things we've already detected in the main project to avoid
 # paying the cost of redetecting them again in ExternalProject_Add()
-set(GIT_EXECUTABLE [==[C:/Program Files/Git/cmd/git.exe]==])
-set(Git_VERSION [==[2.56.0.windows.2]==])
+set(GIT_EXECUTABLE [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe]==])
+set(Git_VERSION [==[2.56.0.windows.4]==])
 set_property(GLOBAL PROPERTY _CMAKE_FindGit_GIT_EXECUTABLE_VERSION
-  [==[C:/Program Files/Git/cmd/git.exe;2.56.0.windows.2]==]
+  [==[C:/Users/1/AppData/Local/Programs/Git/cmd/git.exe;2.56.0.windows.4]==]
 )
 
 
 include(ExternalProject)
 ExternalProject_Add(imgui_sfml-populate
                      "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/SFML/imgui-sfml.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v3.0" "GIT_SHALLOW" "TRUE"
-                    SOURCE_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-src"
-                    BINARY_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-build"
+                    SOURCE_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/imgui_sfml-src"
+                    BINARY_DIR          "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/imgui_sfml-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

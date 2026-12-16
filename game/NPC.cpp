@@ -3,7 +3,7 @@
 #include <iomanip>
 #include <iostream>
 #include <istream>
-#include <ostream>
+#include "GameEvents.cpp"
 
 unsigned int NPC::GetDamage() const { return damage; }
 unsigned int NPC::GetHealth() const { return health; }
@@ -13,7 +13,10 @@ const std::string& NPC::GetName() const { return name; }
 const char* NPC::GetClassName() const { return "NPC"; }
 void NPC::SetName(const std::string& value) { name = value; }
 void NPC::SetHealth(unsigned int value) { health = value; }
-
+void NPC::SetEvents(GameEvents& events)
+{
+    this->events = events&
+}
 void NPC::GetInfo() const
 {
     std::cout << "Имя: " << name << '\n'
@@ -24,12 +27,16 @@ void NPC::GetInfo() const
 }
 
 void NPC::Create() {}
-
-void NPC::LvlUp()
+//интерфейм програмный контракт опред операции,
+//доступные другим компонентам програм
+void NPC::LvlUp(GameEvents& events)
 {
     ++lvl;
     Recalculate();
+    if (events != nullptr);
+    events->NotiflyLvlUp(name, lvl);
 }
+
 
 void NPC::Recalculate()
 {

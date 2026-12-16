@@ -44,7 +44,7 @@ add_executable(DNDGame
     game/Player.cpp
     game/CharacterFactory.cpp
     game/Weapon.cpp
-)
+ "game/GameLog.h" "game/GameLog.cpp" "game/GameStatistics.h" "game/GameStatistics.cpp" "game/GameEvents.h" "game/GameEvents.cpp")
 target_include_directories(DNDGame PRIVATE game)
 target_link_libraries(DNDGame PRIVATE SFML::Graphics SFML::Window SFML::System ImGui-SFML::ImGui-SFML)
 
@@ -52,7 +52,7 @@ add_executable(SceneEditor
     scene_editor/src/main.cpp
     scene_editor/src/Circle.cpp
     scene_editor/src/Rectangle.cpp
-)
+ "game/GameLog.h" "game/GameLog.cpp" "game/GameStatistics.h" "game/GameStatistics.cpp" "game/GameEvents.h" "game/GameEvents.cpp")
 target_include_directories(SceneEditor PRIVATE scene_editor/src)
 target_link_libraries(SceneEditor PRIVATE SFML::Graphics SFML::Window SFML::System ImGui-SFML::ImGui-SFML)
 

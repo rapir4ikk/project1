@@ -1,14 +1,14 @@
 # Target labels
  vorbis-populate
 # Source files and their labels
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test.rule
-C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update.rule

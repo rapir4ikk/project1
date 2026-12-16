@@ -1,8 +1,8 @@
-# Install script for directory: C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-src/src/SFML/Audio
+# Install script for directory: C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-src/src/SFML/Audio
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Users/User/Desktop/Project1/out/install/x64-debug")
+  set(CMAKE_INSTALL_PREFIX "C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -34,30 +34,30 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/ogg-build/cmake_install.cmake")
+  include("C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-build/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-build/cmake_install.cmake")
+  include("C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/vorbis-build/cmake_install.cmake")
+  include("C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-build/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "devel" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/lib/sfml-audio-s-d.lib")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/lib/sfml-audio-s-d.lib")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "devel" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/SFML" TYPE FILE FILES "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/src/SFML/Audio/SFMLAudioDependencies.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/SFML" TYPE FILE FILES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Audio/SFMLAudioDependencies.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-build/src/SFML/Audio/install_local_manifest.txt"
+  file(WRITE "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Audio/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

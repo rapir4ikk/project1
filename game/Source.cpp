@@ -7,12 +7,18 @@
 #include "Wizard.h"
 #include "Weapon.h"
 #include "WeaponQuality.h"
-#include <SFML/Graphics.hpp>
-#include <imgui-SFML.h>
-#include <imgui.h>
 #include <filesystem>
 #include <memory>
 #include <string>
+
+
+#include <SFML/Graphics.hpp>
+#include <imgui-SFML.h>
+#include <imgui.h>
+
+#include "GameEvents.h"
+#include "GameLog.h"
+#include "GameStatistics.h"
 
 namespace 
 {
@@ -64,6 +70,14 @@ void LoadRussianFont()
 
 int main()
 {
+ 
+    Player player;
+    GameLog log;
+    GameStatistics statistics;
+    GameEvents events;
+    events.Subscribe(log);
+    events.Subscribe(statistics);
+
     sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), "Игра ДНД");
     window.setFramerateLimit(60);
     if (!ImGui::SFML::Init(window)) return 1;
