@@ -1,4 +1,4 @@
-#include "CharacterFactory.h"
+﻿#include "CharacterFactory.h"
 #include "GameState.h"
 #include "NPC.h"
 #include "Paladin.h"
@@ -7,82 +7,87 @@
 #include "Wizard.h"
 #include "Weapon.h"
 #include "WeaponQuality.h"
+#include <iostream>
+#include <memory>
+#include <string>
+#include <utility>
+#ifdef _WIN32
+#include <windows.h>
+#undef GetClassName
+#endif
+
+
 #include <SFML/Graphics.hpp>
 #include <imgui-SFML.h>
 #include <imgui.h>
-#include <filesystem>
-#include <memory>
-#include <string>
 
-namespace 
-{
-const char* classes[] = { "Воин", "Маг", "Паладин" };
-const char* qualities[] = { "Обычное", "Необычное", "Редкое", "Эпическое", "Легендарное" };
+#include "GameEvents.h"
+#include "GameLog.h"
+#include "GameStatistics.h"
 
-WeaponQuality GetQuality(int value)
-{
-    return static_cast<WeaponQuality>(value + 1);
-}
-
-const char* QualityName(WeaponQuality quality)
-{
-    switch (quality)
-    {
-    case WeaponQuality::Common: return "Обычное";
-    case WeaponQuality::Uncommon: return "Необычное";
-    case WeaponQuality::Rare: return "Редкое";
-    case WeaponQuality::Epic: return "Эпическое";
-    case WeaponQuality::Legendary: return "Легендарное";
-    default: return "Нет качества";
-    }
-}
-
-void AddDemoWeapons(Warrior* warrior)
-{
-    if (!warrior) return;
-    warrior->AddWeapon({ "Топор", 25, WeaponQuality::Legendary });
-    warrior->AddWeapon({ "Меч", 25, WeaponQuality::Epic });
-    warrior->AddWeapon({ "Лук", 17, WeaponQuality::Rare });
-    warrior->AddWeapon({ "Молот", 30, WeaponQuality::Common });
-    warrior->AddWeapon({ "Кинжал", 12, WeaponQuality::Uncommon });
-}
-
-void LoadRussianFont()
-{
-#ifdef _WIN32
-    const char* fontPath = "C:/Windows/Fonts/arial.ttf";
-    if (std::filesystem::exists(fontPath))
-    {
-        ImGuiIO& io = ImGui::GetIO();
-        io.FontDefault = io.Fonts->AddFontFromFileTTF(
-            fontPath, 18.0f, nullptr, io.Fonts->GetGlyphRangesCyrillic());
-        ImGui::SFML::UpdateFontTexture();
-    }
-#endif
-}
-}
+using namespace std;
 
 int main()
 {
-    sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), "Игра ДНД");
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+#endif
+ 
+    Player player;
+    GameLog log;
+    GameStatistics statistics;
+    GameEvents events;
+    events.Subscribe(log);
+    events.Subscribe(statistics);
+
+    sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), sf::String(L"Игра ДНД"));
     window.setFramerateLimit(60);
     if (!ImGui::SFML::Init(window)) return 1;
-    LoadRussianFont();
+#ifdef _WIN32
+    ImGuiIO& io = ImGui::GetIO();
+    ImFont* font = io.Fonts->AddFontFromFileTTF(
+        "C:/Windows/Fonts/arial.ttf", 18.0f, nullptr,
+        io.Fonts->GetGlyphRangesCyrillic());
+    if (font != nullptr)
+    {
+        io.FontDefault = font;
+        ImGui::SFML::UpdateFontTexture();
+    }
+#endif
 
     
     Weapon axe{ "Топор", 25, WeaponQuality::Legendary };
     Weapon sword{ "Меч", 25, WeaponQuality::Epic };
 
-    Player player;
+    cout << "Сравнение топора и меча" << endl;
+    if (axe != sword)
+        cout << "Оружие разное" << endl;
+    if (axe > sword)
+        cout << "Топор сильнее меча" << endl;
+    else
+        cout << "Топор не сильнее меча" << endl;
+
     GameState state = GameState::MainMenu;
+    const char* classes[] = { "Воин", "Маг", "Паладин" };
+    const PlayerClass classValues[] = {
+        PlayerClass::Warrior, PlayerClass::Wizard, PlayerClass::Paladin
+    };
+    const char* qualities[] = {
+        "Обычное", "Необычное", "Редкое", "Эпическое", "Легендарное"
+    };
+    const WeaponQuality qualityValues[] = {
+        WeaponQuality::Common, WeaponQuality::Uncommon, WeaponQuality::Rare,
+        WeaponQuality::Epic, WeaponQuality::Legendary
+    };
     int selectedClass = 0;
     int selectedQuality = 0;
     char heroName[64] = "Герой";
     bool demoWeaponsAdded = false;
-    bool showComparison = false;
-    bool showWeaponComparison = true;
     sf::Clock clock;
-    std::string message;
+    string message;
+    string weaponMessage;
+    string compareMessage;
 
     while (window.isOpen() && state != GameState::Exit)
     {
@@ -98,11 +103,14 @@ int main()
         switch (state)
         {
         case GameState::MainMenu:
+        {
             ImGui::SetNextWindowSize(ImVec2(470, 520), ImGuiCond_FirstUseEver);
             ImGui::Begin("Главное меню");
+            ImGui::TextUnformatted("Версия 16.12 — исправленная");
             ImGui::TextUnformatted("Игра ДНД");
             ImGui::Separator();
-            if (const NPC* hero = player.PeekCharacter())
+            const NPC* hero = player.PeekCharacter();
+            if (hero != nullptr)
                 ImGui::Text("Текущий герой: %s (%s)", hero->GetName().c_str(), hero->GetClassName());
             else
                 ImGui::TextUnformatted("Герой пока не создан");
@@ -111,30 +119,47 @@ int main()
             if (ImGui::Button("Сюжет", ImVec2(-1, 0))) state = GameState::Story;
             if (ImGui::Button("Характеристики персонажа", ImVec2(-1, 0))) state = GameState::CharacterInfo;
             if (ImGui::Button("Сохранить персонажа", ImVec2(-1, 0)))
-                message = player.Save("save.txt") ? "Персонаж сохранён в save.txt" : "Нет персонажа или ошибка сохранения";
+                {
+                if (player.Save("save.txt"))
+                    message = "Персонаж сохранён в save.txt";
+                else
+                    message = "Нет персонажа или ошибка сохранения";
+            }
             if (ImGui::Button("Загрузить персонажа", ImVec2(-1, 0)))
             {
-                message = player.Load("save.txt") ? "Персонаж загружен" : "Файл сохранения не найден или повреждён";
+                if (player.Load("save.txt"))
+                    message = "Персонаж загружен";
+                else
+                    message = "Файл сохранения не найден или повреждён";
+                if (player.GetCharacter() != nullptr)
+                    player.GetCharacter()->SetEvents(events);
                 demoWeaponsAdded = false;
+                weaponMessage.clear();
+                compareMessage.clear();
             }
             if (ImGui::Button("Выход", ImVec2(-1, 0))) state = GameState::Exit;
             ImGui::End();
             break;
+        }
 
         case GameState::CharacterCreation:
+        {
             ImGui::Begin("Создание персонажа");
             ImGui::InputText("Имя", heroName, sizeof(heroName));
             ImGui::Combo("Класс", &selectedClass, classes, 3);
             ImGui::Combo("Качество снаряжения", &selectedQuality, qualities, 5);
             if (ImGui::Button("Создать"))
             {
-                auto hero = CreateCharacter(static_cast<PlayerClass>(selectedClass + 1));
+                auto hero = CreateCharacter(classValues[selectedClass]);
                 if (hero)
                 {
-                    hero->SetName(heroName[0] ? heroName : "Герой");
-                    hero->SetEquipmentQuality(GetQuality(selectedQuality));
-                    player.Create(std::move(hero));
+                    hero->SetName(heroName);
+                    hero->SetEquipmentQuality(qualityValues[selectedQuality]);
+                    hero->SetEvents(events);
+                    player.Create(move(hero));
                     demoWeaponsAdded = false;
+                weaponMessage.clear();
+                compareMessage.clear();
                     message = "Персонаж создан";
                     state = GameState::MainMenu;
                 }
@@ -144,8 +169,10 @@ int main()
             if (ImGui::Button("Назад")) state = GameState::MainMenu;
             ImGui::End();
             break;
+        }
 
         case GameState::Story:
+        {
             ImGui::Begin("Сюжет");
             ImGui::TextWrapped("Королевству угрожают существа из древнего леса.");
             ImGui::TextWrapped("Создай героя, улучши снаряжение и приготовься к путешествию.");
@@ -154,64 +181,89 @@ int main()
             if (ImGui::Button("Назад")) state = GameState::MainMenu;
             ImGui::End();
             break;
+        }
 
         case GameState::CharacterInfo:
+        {
             ImGui::Begin("Характеристики персонажа");
-            if (NPC* hero = player.GetCharacter())
+            NPC* hero = player.GetCharacter();
+            if (hero != nullptr)
             {
                 ImGui::Text("Имя: %s", hero->GetName().c_str());
-                ImGui::Text("Класс: %s", hero->GetClassName());
-                ImGui::Text("Level: %d", hero->GetLevel());
-                ImGui::Text("HP: %u", hero->GetHealth());
-                ImGui::Text("Damage: %u", hero->GetDamage());
+                if (hero->GetClass() == PlayerClass::Warrior) ImGui::TextUnformatted("Класс: Воин");
+                if (hero->GetClass() == PlayerClass::Wizard) ImGui::TextUnformatted("Класс: Маг");
+                if (hero->GetClass() == PlayerClass::Paladin) ImGui::TextUnformatted("Класс: Паладин");
+                ImGui::Text("Уровень: %u", hero->GetLevel());
+                ImGui::Text("Здоровье: %u", hero->GetHealth());
+                ImGui::Text("Урон: %u", hero->GetDamage());
                 ImGui::Text("Броня: %u", hero->GetArmor());
-                if (ImGui::Button("Повысить уровень")) hero->LvlUp();
+                if (ImGui::Button("Повысить уровень"))
+                {
+                    hero->LvlUp();
+                    statistics.Show();
+                }
 
-                if (auto* warrior = dynamic_cast<Warrior*>(hero))
+                Warrior* warrior = dynamic_cast<Warrior*>(hero);
+                if (warrior != nullptr)
                 {
                     ImGui::Separator();
                     ImGui::TextUnformatted("Оружие воина");
                     if (ImGui::Button("Добавить 5 видов оружия") && !demoWeaponsAdded)
                     {
-                        AddDemoWeapons(warrior);
+                        warrior->AddWeapon({ "Топор", 25, WeaponQuality::Legendary });
+                        warrior->AddWeapon({ "Меч", 25, WeaponQuality::Epic });
+                        warrior->AddWeapon({ "Лук", 17, WeaponQuality::Rare });
+                        warrior->AddWeapon({ "Молот", 30, WeaponQuality::Common });
+                        warrior->AddWeapon({ "Кинжал", 12, WeaponQuality::Uncommon });
                         demoWeaponsAdded = true;
+                        weaponMessage = "Оружие добавлено";
                     }
                     ImGui::SameLine();
-                    if (ImGui::Button("Сортировать оружие")) warrior->SortWeapons();
-                    if (const Weapon* best = warrior->BestWeapon())
-                        ImGui::Text("Лучшее оружие: %s | Damage: %u | Качество: %s",
-                            best->name.c_str(), best->damage, QualityName(best->quality));
-                    ImGui::TextWrapped("std::sort сортирует оружие по урону, а при равном уроне — по качеству.");
-                    ImGui::TextWrapped("std::max_element находит самое сильное оружие в списке.");
+                    if (ImGui::Button("Сортировать оружие"))
+                    {
+                        warrior->SortWeapons();
+                        weaponMessage = "Оружие отсортировано";
+                    }
+                    for (const Weapon& weapon : warrior->GetWeapons())
+                    {
+                        ImGui::Text("%s: урон %u", weapon.name.c_str(), weapon.damage);
+                    }
+                    const Weapon* best = warrior->BestWeapon();
+                    if (best != nullptr)
+                    {
+                        const char* qualityName = "Нет качества";
+                        for (int i = 0; i < 5; i++)
+                        {
+                            if (best->quality == qualityValues[i])
+                                qualityName = qualities[i];
+                        }
+                        if (ImGui::Button("Лучшее оружие"))
+                        {
+                            weaponMessage = "Лучшее оружие: " + best->name + ", урон: " + to_string(best->damage) + ", " + qualityName;
+                        }
+                    }
+                    ImGui::Text("Количество оружия: %d", (int)warrior->GetWeapons().size());
+                    ImGui::TextWrapped("%s", weaponMessage.c_str());
                 }
 
-                ImGui::Separator();
-                if (ImGui::Button("Сравнить персонажей")) showComparison = !showComparison;
-                if (showComparison)
+                if (ImGui::Button("Сравнить персонажей"))
                 {
-                    auto testHero = CreateCharacter(PlayerClass::Warrior);
-                    testHero->SetName("Тестовый воин");
-                    ImGui::TextUnformatted("Сравнение персонажей идёт по Level.");
-                    ImGui::Text("Твой Level: %d", hero->GetLevel());
-                    ImGui::Text("Level тестового воина: %d", testHero->GetLevel());
-                    ImGui::Text("Твой герой == тестовый: %s", (*hero == *testHero) ? "да" : "нет");
-                    ImGui::Text("Твой герой > тестового: %s", (*hero > *testHero) ? "да" : "нет");
+                    Warrior testHero;
+                    if (*hero == testHero)
+                        compareMessage = "Уровни одинаковые";
+                    if (*hero > testHero)
+                        compareMessage = "Уровень героя выше";
+                    if (*hero < testHero)
+                        compareMessage = "Уровень героя ниже";
                 }
+                ImGui::TextWrapped("%s", compareMessage.c_str());
             }
             else ImGui::TextUnformatted("Сначала создай персонажа!");
 
-            ImGui::Separator();
-            if (ImGui::CollapsingHeader("Сравнение топора и меча", ImGuiTreeNodeFlags_DefaultOpen))
-            {
-                ImGui::Text("Топор: Damage %u, качество: %s", axe.damage, QualityName(axe.quality));
-                ImGui::Text("Меч: Damage %u, качество: %s", sword.damage, QualityName(sword.quality));
-                ImGui::Text("Оружие разное: %s", (axe != sword) ? "да" : "нет");
-                ImGui::Text("Топор сильнее меча: %s", (axe > sword) ? "да" : "нет");
-                ImGui::TextWrapped("Если Damage одинаковый, сравнение дополнительно смотрит на качество оружия.");
-            }
             if (ImGui::Button("Назад")) state = GameState::MainMenu;
             ImGui::End();
             break;
+        }
 
         case GameState::Exit:
             break;

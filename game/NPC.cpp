@@ -3,7 +3,9 @@
 #include <iomanip>
 #include <iostream>
 #include <istream>
-#include <ostream>
+#include "GameEvents.h"
+
+using namespace std;
 
 unsigned int NPC::GetDamage() const { return damage; }
 unsigned int NPC::GetHealth() const { return health; }
@@ -13,29 +15,39 @@ const std::string& NPC::GetName() const { return name; }
 const char* NPC::GetClassName() const { return "NPC"; }
 void NPC::SetName(const std::string& value) { name = value; }
 void NPC::SetHealth(unsigned int value) { health = value; }
-
+void NPC::SetEvents(GameEvents& events)
+{
+    this->events = &events;
+}
 void NPC::GetInfo() const
 {
-    std::cout << "Имя: " << name << '\n'
-              << "Здоровье: " << health << '\n'
-              << "Урон: " << damage << '\n'
-              << "Уровень: " << lvl << '\n'
-              << "Броня: " << armor << '\n';
+    cout << "Имя: " << name << endl;
+    cout << "Здоровье: " << health << endl;
+    cout << "Урон: " << damage << endl;
+    cout << "Уровень: " << lvl << endl;
+    cout << "Броня: " << armor << endl;
 }
 
 void NPC::Create() {}
-
+//интерфейм програмный контракт опред операции,
+//доступные другим компонентам програм
 void NPC::LvlUp()
 {
-    ++lvl;
+    lvl += 1;
+    cout << name << " повысил уровень персонажа " << endl;
     Recalculate();
+    if (events != nullptr)
+    {
+        events->NotiflyLvlUp(name, lvl);
+    }
 }
+
 
 void NPC::Recalculate()
 {
-    damage += 1 + static_cast<unsigned int>(lvl * 0.1);
-    health += 1 + static_cast<unsigned int>(lvl * 0.1);
-    armor += 1 + static_cast<unsigned int>(lvl * 0.1);
+    damage += (1 + lvl * 0.1);
+    health += (1 + lvl * 0.1);
+    armor += (1 + lvl * 0.1);
 }
 
 void NPC::SetEquipmentQuality(WeaponQuality) {}
@@ -62,7 +74,10 @@ bool NPC::operator>=(const NPC& other) const { return !(*this < other); }
 void TakeDamage(NPC* npc, unsigned int value)
 {
     if (!npc) return;
-    npc->SetHealth(value >= npc->GetHealth() ? 0 : npc->GetHealth() - value);
-    std::cout << "Получено урона: " << value
-              << ". Осталось здоровья: " << npc->GetHealth() << '\n';
+    if (value >= npc->GetHealth())
+        npc->SetHealth(0);
+    else
+        npc->SetHealth(npc->GetHealth() - value);
+    cout << npc->GetName() << " получил урон " << value << endl;
+    cout << "Оставшееся здоровье = " << npc->GetHealth() << endl;
 }

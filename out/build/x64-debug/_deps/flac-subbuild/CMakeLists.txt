@@ -27,9 +27,9 @@ set_property(GLOBAL PROPERTY _CMAKE_FindGit_GIT_EXECUTABLE_VERSION
 
 include(ExternalProject)
 ExternalProject_Add(flac-populate
-                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/flac.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "1.4.3" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DFLAC_DIR=C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-src" "-P" "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/sfml-src/tools/flac/PatchFLAC.cmake"
-                    SOURCE_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-src"
-                    BINARY_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/flac-build"
+                     "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/xiph/flac.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "1.4.3" "GIT_SHALLOW" "ON" "PATCH_COMMAND" "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe" "-DFLAC_DIR=C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-src" "-P" "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-src/tools/flac/PatchFLAC.cmake"
+                    SOURCE_DIR          "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-src"
+                    BINARY_DIR          "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

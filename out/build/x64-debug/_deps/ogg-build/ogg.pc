@@ -1,9 +1,9 @@
 # ogg pkg-config file
 
-prefix=C:/Users/User/Desktop/Project1/out/install/x64-debug
-exec_prefix=C:/Users/User/Desktop/Project1/out/install/x64-debug/bin
-libdir=C:/Users/User/Desktop/Project1/out/install/x64-debug/lib
-includedir=C:/Users/User/Desktop/Project1/out/install/x64-debug/include
+prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug
+exec_prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/bin
+libdir=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/lib
+includedir=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/include
 
 Name: ogg
 Description: ogg is a library for manipulating ogg bitstreams

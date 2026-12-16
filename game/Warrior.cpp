@@ -2,6 +2,8 @@
 #include <algorithm>
 #include <iomanip>
 #include <iostream>
+
+using namespace std;
 #include <istream>
 #include <ostream>
 #include <utility>
@@ -16,7 +18,7 @@ Warrior::Warrior()
 
 Warrior::Warrior(std::string value, unsigned int level) : Warrior()
 {
-    name = std::move(value);
+    name = value;
     for (unsigned int i = 1; i < level; ++i) LvlUp();
 }
 
@@ -26,9 +28,9 @@ PlayerClass Warrior::GetClass() const { return PlayerClass::Warrior; }
 void Warrior::GetInfo() const
 {
     NPC::GetInfo();
-    std::cout << "Сила: " << strenght << '\n';
+    cout << "Сила: " << strenght << '\n';
     for (const Weapon& weapon : weapons)
-        std::cout << "Оружие: " << weapon.name << ", урон: " << weapon.damage
+        cout << "Оружие: " << weapon.name << ", урон: " << weapon.damage
                   << ", качество: " << static_cast<int>(weapon.quality) << '\n';
 }
 
@@ -48,16 +50,20 @@ void Warrior::AddWeapon(const Weapon& weapon) { weapons.push_back(weapon); }
 
 void Warrior::Recalculate()
 {
-    const unsigned int bonus = 1 + static_cast<unsigned int>(lvl * strenght * 0.1);
-    damage += bonus;
-    health += bonus;
-    armor += bonus;
+    damage += (1 + lvl * strenght * 0.1);
+    health += (1 + lvl * strenght * 0.1);
+    armor += (1 + lvl * strenght * 0.1);
 }
 
 void Warrior::SetEquipmentQuality(WeaponQuality quality)
 {
     GetWeapon().quality = quality;
     GetWeapon().damage += QualityBonus(quality);
+}
+
+const std::vector<Weapon>& Warrior::GetWeapons() const
+{
+    return weapons;
 }
 
 void Warrior::SortWeapons()

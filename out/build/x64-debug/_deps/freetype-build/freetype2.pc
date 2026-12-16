@@ -1,4 +1,4 @@
-prefix=C:/Users/User/Desktop/Project1/out/install/x64-debug
+prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug
 exec_prefix=${prefix}
 libdir=${prefix}/lib
 includedir=${prefix}/include

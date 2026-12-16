@@ -22,6 +22,7 @@ public:
     void AddWeapon(const Weapon& weapon);
     void Recalculate() override;
     void SetEquipmentQuality(WeaponQuality quality) override;
+    const std::vector<Weapon>& GetWeapons() const;
     void SortWeapons();
     const Weapon* BestWeapon() const;
     void Save(std::ostream& out) const override;

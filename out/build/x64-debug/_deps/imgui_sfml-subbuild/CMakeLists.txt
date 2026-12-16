@@ -28,8 +28,8 @@ set_property(GLOBAL PROPERTY _CMAKE_FindGit_GIT_EXECUTABLE_VERSION
 include(ExternalProject)
 ExternalProject_Add(imgui_sfml-populate
                      "UPDATE_DISCONNECTED" "False" "GIT_REPOSITORY" "https://github.com/SFML/imgui-sfml.git" "EXTERNALPROJECT_INTERNAL_ARGUMENT_SEPARATOR" "GIT_TAG" "v3.0" "GIT_SHALLOW" "TRUE"
-                    SOURCE_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-src"
-                    BINARY_DIR          "C:/Users/User/Desktop/Project1/out/build/x64-debug/_deps/imgui_sfml-build"
+                    SOURCE_DIR          "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-src"
+                    BINARY_DIR          "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

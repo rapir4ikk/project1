@@ -1,6 +1,8 @@
 #include "Paladin.h"
 #include <iostream>
 
+using namespace std;
+
 Paladin::Paladin()
 {
     intellect = 25;
@@ -18,19 +20,18 @@ PlayerClass Paladin::GetClass() const { return PlayerClass::Paladin; }
 void Paladin::GetInfo() const
 {
     NPC::GetInfo();
-    std::cout << "Сила: " << strenght << '\n'
+    cout << "Сила: " << strenght << '\n'
               << "Интеллект: " << intellect << '\n';
     const Weapon* weapon = BestWeapon();
-    if (weapon) std::cout << "Оружие: " << weapon->name << ", урон: " << weapon->damage << '\n';
-    if (!spells.empty()) std::cout << "Заклинание: " << spells.front().name << '\n';
+    if (weapon) cout << "Оружие: " << weapon->name << ", урон: " << weapon->damage << '\n';
+    if (!spells.empty()) cout << "Заклинание: " << spells.front().name << '\n';
 }
 
 void Paladin::Recalculate()
 {
-    const unsigned int bonus = 1 + static_cast<unsigned int>(lvl * (strenght + intellect) * 0.05);
-    damage += bonus;
-    health += bonus;
-    armor += bonus;
+    damage += (1 + lvl * (strenght + intellect) * 0.05);
+    health += (1 + lvl * (strenght + intellect) * 0.05);
+    armor += (1 + lvl * (strenght + intellect) * 0.05);
 }
 
 void Paladin::SetEquipmentQuality(WeaponQuality quality)

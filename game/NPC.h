@@ -4,6 +4,8 @@
 #include "PlayerClass.h"
 #include "WeaponQuality.h"
 
+class GameEvents;
+
 class NPC
 {
 protected:
@@ -13,6 +15,7 @@ protected:
     short lvl{1};
     unsigned int armor{5};
     bool isEnemy{true};
+    GameEvents* events = nullptr;
 
 public:
     virtual ~NPC() = default;
@@ -28,6 +31,7 @@ public:
 
     virtual void GetInfo() const;
     virtual void Create();
+    void SetEvents(GameEvents& events);
     void LvlUp();
     virtual void Recalculate();
     virtual void SetEquipmentQuality(WeaponQuality quality);
