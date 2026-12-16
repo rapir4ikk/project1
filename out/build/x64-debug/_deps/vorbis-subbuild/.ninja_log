@@ -1,4 +1,5 @@
 # ninja log v7
+<<<<<<< HEAD
 3	66	8191426320534743	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	a6e3040615c0bc4e
 3	66	8191426320534743	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	a6e3040615c0bc4e
 67	32301	8191426642895536	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	4a77aba9eccca3f3
@@ -35,3 +36,50 @@
 581	673	8191446646698101	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ed6570801448adb9
 581	673	8191446646698101	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	ed6570801448adb9
 581	673	8191446646698101	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ed6570801448adb9
+=======
+5	53	8191127067830907	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	123ce2b52c463261
+4	51	8191116660484418	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	9a8cf405facf1179
+53	98	8191127068289694	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	64cf50c0dc871ced
+51	4958	8191116709546282	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	64cf50c0dc871ced
+5	139	8191149030996627	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	fd19dd05ef072657
+139	187	8191149032770818	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	a844dce58e80bbc4
+5093	5142	8191116711400183	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	a844dce58e80bbc4
+187	235	8191149033253966	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	1b9c0110a3f17a63
+5142	5188	8191116711862968	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	1b9c0110a3f17a63
+236	283	8191149033732364	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	4219743411b63796
+5188	5234	8191116712321745	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	4219743411b63796
+283	329	8191149034191181	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	bb45649ef99cab54
+5234	5280	8191116712780591	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	bb45649ef99cab54
+329	375	8191149034655298	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	477fd60e0faebd9a
+5280	5326	8191116713239426	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	477fd60e0faebd9a
+375	435	8191149035251639	CMakeFiles/vorbis-populate-complete	ca18375e6c46a53d
+375	435	8191149035251639	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ca18375e6c46a53d
+5326	5385	8191116713832958	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	58925fd0b8b695ef
+5326	5385	8191116713832958	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	58925fd0b8b695ef
+5	53	8191127067830907	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	123ce2b52c463261
+53	98	8191127068289694	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	64cf50c0dc871ced
+5	139	8191149030996627	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	fd19dd05ef072657
+139	187	8191149032770818	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	a844dce58e80bbc4
+187	235	8191149033253966	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	1b9c0110a3f17a63
+236	283	8191149033732364	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	4219743411b63796
+283	329	8191149034191181	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	bb45649ef99cab54
+329	375	8191149034655298	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	477fd60e0faebd9a
+375	435	8191149035251639	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	ca18375e6c46a53d
+375	435	8191149035251639	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ca18375e6c46a53d
+5	135	8191151784646036	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	fd19dd05ef072657
+5	135	8191151784646036	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	fd19dd05ef072657
+136	183	8191151786377897	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	a844dce58e80bbc4
+136	183	8191151786377897	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	a844dce58e80bbc4
+183	229	8191151786841512	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	1b9c0110a3f17a63
+183	229	8191151786841512	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	1b9c0110a3f17a63
+229	275	8191151787305480	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	4219743411b63796
+229	275	8191151787305480	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	4219743411b63796
+275	322	8191151787774196	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	bb45649ef99cab54
+275	322	8191151787774196	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	bb45649ef99cab54
+323	368	8191151788232970	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	477fd60e0faebd9a
+323	368	8191151788232970	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	477fd60e0faebd9a
+368	428	8191151788831367	CMakeFiles/vorbis-populate-complete	ca18375e6c46a53d
+368	428	8191151788831367	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ca18375e6c46a53d
+368	428	8191151788831367	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	ca18375e6c46a53d
+368	428	8191151788831367	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ca18375e6c46a53d
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

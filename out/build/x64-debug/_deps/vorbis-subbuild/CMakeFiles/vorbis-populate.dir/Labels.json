@@ -2,6 +2,7 @@
 	"sources" : 
 	[
 		{
+<<<<<<< HEAD
 			"file" : "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate"
 		},
 		{
@@ -33,6 +34,39 @@
 		},
 		{
 			"file" : "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update.rule"
+=======
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update.rule"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 		}
 	],
 	"target" : 

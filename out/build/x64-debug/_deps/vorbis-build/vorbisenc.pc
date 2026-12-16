@@ -1,9 +1,16 @@
 # libvorbisenc pkg-config source file
 
+<<<<<<< HEAD
 prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug
 exec_prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/bin
 libdir=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/lib
 includedir=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug/include
+=======
+prefix=C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug
+exec_prefix=C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug/bin
+libdir=C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug/lib
+includedir=C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug/include
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 Name: vorbisenc
 Description: vorbisenc is a library that provides a convenient API for setting up an encoding environment using libvorbis

@@ -3,9 +3,13 @@
 #include <iomanip>
 #include <iostream>
 #include <istream>
+<<<<<<< HEAD
 #include "GameEvents.h"
 
 using namespace std;
+=======
+#include "GameEvents.cpp"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 unsigned int NPC::GetDamage() const { return damage; }
 unsigned int NPC::GetHealth() const { return health; }
@@ -17,7 +21,11 @@ void NPC::SetName(const std::string& value) { name = value; }
 void NPC::SetHealth(unsigned int value) { health = value; }
 void NPC::SetEvents(GameEvents& events)
 {
+<<<<<<< HEAD
     this->events = &events;
+=======
+    this->events = events&
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 }
 void NPC::GetInfo() const
 {
@@ -31,15 +39,24 @@ void NPC::GetInfo() const
 void NPC::Create() {}
 //интерфейм програмный контракт опред операции,
 //доступные другим компонентам програм
+<<<<<<< HEAD
 void NPC::LvlUp()
+=======
+void NPC::LvlUp(GameEvents& events)
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 {
     lvl += 1;
     cout << name << " повысил уровень персонажа " << endl;
     Recalculate();
+<<<<<<< HEAD
     if (events != nullptr)
     {
         events->NotiflyLvlUp(name, lvl);
     }
+=======
+    if (events != nullptr);
+    events->NotiflyLvlUp(name, lvl);
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 }
 
 

@@ -2,6 +2,7 @@
 	"sources" : 
 	[
 		{
+<<<<<<< HEAD
 			"file" : "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/CMakeFiles/flac-populate"
 		},
 		{
@@ -33,6 +34,39 @@
 		},
 		{
 			"file" : "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update.rule"
+=======
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/CMakeFiles/flac-populate"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/CMakeFiles/flac-populate.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update.rule"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 		}
 	],
 	"target" : 

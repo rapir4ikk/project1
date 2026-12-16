@@ -31,8 +31,12 @@ public:
 
     virtual void GetInfo() const;
     virtual void Create();
+<<<<<<< HEAD
     void SetEvents(GameEvents& events);
     void LvlUp();
+=======
+    void LvlUp(GameEvents& events);
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     virtual void Recalculate();
     virtual void SetEquipmentQuality(WeaponQuality quality);
     virtual PlayerClass GetClass() const;

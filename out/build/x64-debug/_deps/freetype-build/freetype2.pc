@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 prefix=C:/Users/User/Documents/GitHub/project1/out/install/x64-debug
+=======
+prefix=C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 exec_prefix=${prefix}
 libdir=${prefix}/lib
 includedir=${prefix}/include

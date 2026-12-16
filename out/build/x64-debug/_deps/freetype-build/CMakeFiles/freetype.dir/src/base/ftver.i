@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 #line 1 "C:\\Users\\User\\Documents\\GitHub\\project1\\out\\build\\x64-debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+=======
+#line 1 "C:\\Users\\1\\Documents\\GitHub\\project1\\out\\build\\x64-Debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 
 
@@ -39,7 +43,7 @@
 
 
 #pragma warning(push)
-#pragma warning(disable: 4001)
+#pragma warning(disable:4001) 
 #line 23 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\winapifamily.h"
 #pragma once
 #line 25 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\winapifamily.h"
@@ -65,7 +69,7 @@
 
 
 #pragma warning(push)
-#pragma warning(disable: 4001)
+#pragma warning(disable:4001) 
 #line 23 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\winpackagefamily.h"
 #pragma once
 #line 25 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\winpackagefamily.h"
@@ -399,9 +403,9 @@
 
 
 #pragma warning(push)
-#pragma warning(disable: 4668)
+#pragma warning(disable:4668) 
 #line 23 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\sdkddkver.h"
-#pragma warning(disable: 4001)
+#pragma warning(disable:4001) 
 #line 25 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\sdkddkver.h"
 
 #pragma once
@@ -3788,7 +3792,7 @@
 
 
 #pragma warning(push)
-#pragma warning(disable: 4668)
+#pragma warning(disable:4668) 
 #line 24 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\SpecStrings.h"
 
 
@@ -3827,7 +3831,7 @@
 
 
 
-#line 1 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -3977,11 +3981,11 @@
 
 
 
-#line 151 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 151 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
-#line 155 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 155 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -4011,29 +4015,29 @@
 
 
 
-#line 185 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 185 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
-#line 188 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 188 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
-#line 190 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 190 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
 
 
-#line 196 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 196 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
-#line 200 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 200 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
 
 
 
-#line 207 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 207 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -4045,7 +4049,7 @@
 
 
 
-#line 219 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 219 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -4055,7 +4059,7 @@
 
 
 
-#line 229 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 229 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5381,7 +5385,7 @@
 
 
 
-#line 1555 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1555 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5412,7 +5416,7 @@
 
 
 
-#line 1586 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1586 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5437,7 +5441,7 @@
 
 
 
-#line 1611 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1611 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5450,7 +5454,7 @@
 
 
 
-#line 1624 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1624 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5489,7 +5493,7 @@
 
 
 
-#line 1663 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1663 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5601,7 +5605,7 @@
 
 
 
-#line 1775 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1775 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5704,7 +5708,7 @@
 
 
 
-#line 1878 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 1878 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5873,7 +5877,7 @@
 
 
 
-#line 2047 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2047 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -5975,7 +5979,7 @@
 
 
 
-#line 2149 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2149 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6192,8 +6196,8 @@
 
 
 
-#line 2366 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
-#line 2367 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2366 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
+#line 2367 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6421,7 +6425,7 @@
 
 
 
-#line 2595 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2595 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
     
     
     
@@ -6460,7 +6464,7 @@
     
     
 
-#line 2634 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2634 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6694,7 +6698,7 @@
 
 
 
-#line 2868 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2868 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6704,7 +6708,7 @@
 
 
 
-#line 2878 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2878 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6712,24 +6716,24 @@
     
 
 
-#line 2886 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
-#line 2887 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2886 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
+#line 2887 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
 
 
 
-#line 2894 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
-#line 2895 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2894 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
+#line 2895 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
 
 
 
-#line 2902 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
-#line 2903 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2902 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
+#line 2903 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6741,7 +6745,7 @@
 
 
 
-#line 2915 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2915 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6775,7 +6779,7 @@
 
 
 
-#line 2949 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 2949 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 
 
 
@@ -6801,7 +6805,7 @@
 
 
 
-#line 1 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\concurrencysal.h"
+#line 1 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\concurrencysal.h"
 
 
 
@@ -7092,11 +7096,11 @@
 
 
 
-#line 292 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\concurrencysal.h"
+#line 292 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\concurrencysal.h"
 
 
 
-#line 296 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\concurrencysal.h"
+#line 296 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\concurrencysal.h"
 
 
 
@@ -7189,14 +7193,14 @@
 
 
 
-#line 389 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\concurrencysal.h"
+#line 389 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\concurrencysal.h"
 
 
 
 
 
-#line 395 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\concurrencysal.h"
-#line 2975 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include\\sal.h"
+#line 395 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\concurrencysal.h"
+#line 2975 "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\sal.h"
 #line 62 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared\\SpecStrings.h"
 
 
@@ -9390,7 +9394,11 @@
 
 #line 276 "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\um\\windows.h"
 
+<<<<<<< HEAD
 #line 20 "C:\\Users\\User\\Documents\\GitHub\\project1\\out\\build\\x64-debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+=======
+#line 20 "C:\\Users\\1\\Documents\\GitHub\\project1\\out\\build\\x64-Debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 
 
@@ -9401,14 +9409,22 @@ PRODUCTVERSION       2,13,2,0
 FILEFLAGSMASK        0x0000003FL
 
 FILEFLAGS            0x00000001L
+<<<<<<< HEAD
 #line 31 "C:\\Users\\User\\Documents\\GitHub\\project1\\out\\build\\x64-debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+=======
+#line 31 "C:\\Users\\1\\Documents\\GitHub\\project1\\out\\build\\x64-Debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 
 
 
 FILETYPE             0x00000007L
 
+<<<<<<< HEAD
 #line 38 "C:\\Users\\User\\Documents\\GitHub\\project1\\out\\build\\x64-debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+=======
+#line 38 "C:\\Users\\1\\Documents\\GitHub\\project1\\out\\build\\x64-Debug\\_deps\\freetype-src\\src\\base\\ftver.rc"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 BEGIN
   BLOCK "StringFileInfo"
   BEGIN

@@ -7,6 +7,7 @@
 #include "Wizard.h"
 #include "Weapon.h"
 #include "WeaponQuality.h"
+<<<<<<< HEAD
 #include <iostream>
 #include <memory>
 #include <string>
@@ -24,15 +25,37 @@
 #include "GameEvents.h"
 #include "GameLog.h"
 #include "GameStatistics.h"
+=======
+#include <filesystem>
+#include <memory>
+#include <string>
+
+
+#include <SFML/Graphics.hpp>
+#include <imgui-SFML.h>
+#include <imgui.h>
+
+#include "GameEvents.h"
+#include "GameLog.h"
+#include "GameStatistics.h"
+
+namespace 
+{
+const char* classes[] = { "Воин", "Маг", "Паладин" };
+const char* qualities[] = { "Обычное", "Необычное", "Редкое", "Эпическое", "Легендарное" };
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 using namespace std;
 
 int main()
 {
+<<<<<<< HEAD
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 #endif
+=======
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
  
     Player player;
     GameLog log;
@@ -41,7 +64,11 @@ int main()
     events.Subscribe(log);
     events.Subscribe(statistics);
 
+<<<<<<< HEAD
     sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), sf::String(L"Игра ДНД"));
+=======
+    sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), "Игра ДНД");
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     window.setFramerateLimit(60);
     if (!ImGui::SFML::Init(window)) return 1;
 #ifdef _WIN32

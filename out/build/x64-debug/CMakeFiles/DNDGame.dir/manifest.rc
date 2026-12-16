@@ -1,2 +1,6 @@
 #pragma code_page(65001)
+<<<<<<< HEAD
 1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/CMakeFiles/DNDGame.dir/embed.manifest"
+=======
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/CMakeFiles/DNDGame.dir/embed.manifest"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

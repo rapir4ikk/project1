@@ -34,7 +34,11 @@ include CMakeFiles\rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
+<<<<<<< HEAD
 cmake_ninja_workdir = C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild\
+=======
+cmake_ninja_workdir = C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild\
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 #############################################
 # Utility command for imgui_sfml-populate
@@ -46,7 +50,11 @@ build imgui_sfml-populate: phony CMakeFiles\imgui_sfml-populate CMakeFiles\imgui
 # Utility command for edit_cache
 
 build CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -57,7 +65,11 @@ build edit_cache: phony CMakeFiles\edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild -BC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild -BC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -75,7 +87,11 @@ build CMakeFiles\imgui_sfml-populate | ${cmake_ninja_workdir}CMakeFiles\imgui_sf
 # Custom command for CMakeFiles\imgui_sfml-populate-complete
 
 build CMakeFiles\imgui_sfml-populate-complete imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-done | ${cmake_ninja_workdir}CMakeFiles\imgui_sfml-populate-complete ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-done: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-mkdir imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-download imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-configure imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-test
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/CMakeFiles/imgui_sfml-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-done"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/CMakeFiles/imgui_sfml-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-done"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Completed 'imgui_sfml-populate'
   restat = 1
 
@@ -84,7 +100,11 @@ build CMakeFiles\imgui_sfml-populate-complete imgui_sfml-populate-prefix\src\img
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-build
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-build | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-build: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-configure
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-build"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-build"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No build step for 'imgui_sfml-populate'
   restat = 1
 
@@ -93,7 +113,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-configure
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-configure | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-configure: CUSTOM_COMMAND imgui_sfml-populate-prefix\tmp\imgui_sfml-populate-cfgcmd.txt imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-configure"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-configure"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No configure step for 'imgui_sfml-populate'
   restat = 1
 
@@ -102,7 +126,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-download
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-download | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-download: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-gitinfo.txt imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-mkdir
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-download"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-download"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing download step (git clone) for 'imgui_sfml-populate'
   pool = console
   restat = 1
@@ -112,7 +140,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-build
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-install"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-install"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No install step for 'imgui_sfml-populate'
   restat = 1
 
@@ -121,7 +153,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-mkdir
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-mkdir | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-mkdir: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-mkdir"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-mkdir"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Creating directories for 'imgui_sfml-populate'
   restat = 1
 
@@ -130,7 +166,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-patch-info.txt imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-patch"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-patch"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No patch step for 'imgui_sfml-populate'
   pool = console
   restat = 1
@@ -140,7 +180,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-test
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-test | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-test: CUSTOM_COMMAND imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-install
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-test"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\imgui_sfml-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/src/imgui_sfml-populate-stamp/imgui_sfml-populate-test"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No test step for 'imgui_sfml-populate'
   restat = 1
 
@@ -149,7 +193,11 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # Custom command for imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update
 
 build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update | ${cmake_ninja_workdir}imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update: CUSTOM_COMMAND imgui_sfml-populate-prefix\tmp\imgui_sfml-populate-gitupdate.cmake imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-update-info.txt imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-populate-download
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-gitupdate.cmake"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\imgui_sfml-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild/imgui_sfml-populate-prefix/tmp/imgui_sfml-populate-gitupdate.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing update step for 'imgui_sfml-populate'
   pool = console
 
@@ -162,14 +210,22 @@ build imgui_sfml-populate-prefix\src\imgui_sfml-populate-stamp\imgui_sfml-popula
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build codegen: phony
 
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build all: phony imgui_sfml-populate
 
@@ -180,7 +236,11 @@ build all: phony imgui_sfml-populate
 #############################################
 # Re-run CMake if any of its inputs changed.
 
+<<<<<<< HEAD
 build build.ninja C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt imgui_sfml-populate-prefix\tmp\imgui_sfml-populate-mkdirs.cmake
+=======
+build build.ninja C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\imgui_sfml-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt imgui_sfml-populate-prefix\tmp\imgui_sfml-populate-mkdirs.cmake
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   pool = console
 
 

@@ -1,6 +1,7 @@
 {
 	"InstallScripts" : 
 	[
+<<<<<<< HEAD
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/cmake_install.cmake",
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-build/cmake_install.cmake",
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-build/src/SFML/cmake_install.cmake",
@@ -19,6 +20,26 @@
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-build/cmake_install.cmake",
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-build/lib/cmake_install.cmake",
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui_sfml-build/cmake_install.cmake"
+=======
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/System/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Main/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Window/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Network/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Graphics/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/freetype-build/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-build/src/SFML/Audio/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-build/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/src/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/src/libFLAC/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/microbench/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-build/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-build/lib/cmake_install.cmake",
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/imgui_sfml-build/cmake_install.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 	],
 	"Parallel" : false
 }

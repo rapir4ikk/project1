@@ -1,7 +1,11 @@
 {
 	"InstallScripts" : 
 	[
+<<<<<<< HEAD
 		"C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/cmake_install.cmake"
+=======
+		"C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-subbuild/cmake_install.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 	],
 	"Parallel" : false
 }

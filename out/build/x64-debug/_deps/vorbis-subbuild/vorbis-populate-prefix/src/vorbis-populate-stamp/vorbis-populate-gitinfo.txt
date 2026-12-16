@@ -3,9 +3,15 @@
 # No other meaning or use of this file is supported.
 
 method=git
+<<<<<<< HEAD
 command=C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitclone.cmake
 source_dir=C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-src
 work_dir=C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps
+=======
+command=C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitclone.cmake
+source_dir=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-src
+work_dir=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 repository=https://github.com/xiph/vorbis.git
 remote=origin
 init_submodules=TRUE

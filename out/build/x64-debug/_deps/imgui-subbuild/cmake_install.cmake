@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Install script for directory: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild
+=======
+# Install script for directory: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -35,7 +39,11 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
+<<<<<<< HEAD
   file(WRITE "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild/install_local_manifest.txt"
+=======
+  file(WRITE "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild/install_local_manifest.txt"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -51,6 +59,10 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+<<<<<<< HEAD
   file(WRITE "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild/${CMAKE_INSTALL_MANIFEST}"
+=======
+  file(WRITE "C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/imgui-subbuild/${CMAKE_INSTALL_MANIFEST}"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

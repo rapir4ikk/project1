@@ -1,6 +1,7 @@
 # Target labels
  sfml-populate
 # Source files and their labels
+<<<<<<< HEAD
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete.rule
@@ -12,3 +13,16 @@ C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update.rule
+=======
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update.rule
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

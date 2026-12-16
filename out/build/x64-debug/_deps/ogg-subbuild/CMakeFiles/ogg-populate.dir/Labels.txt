@@ -1,6 +1,7 @@
 # Target labels
  ogg-populate
 # Source files and their labels
+<<<<<<< HEAD
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete.rule
@@ -12,3 +13,16 @@ C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/o
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update.rule
+=======
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update.rule
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

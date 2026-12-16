@@ -1,8 +1,16 @@
+<<<<<<< HEAD
 # Install script for directory: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
   set(CMAKE_INSTALL_PREFIX "C:/Users/User/Documents/GitHub/project1/out/install/x64-debug")
+=======
+# Install script for directory: C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-src
+
+# Set the install prefix
+if(NOT DEFINED CMAKE_INSTALL_PREFIX)
+  set(CMAKE_INSTALL_PREFIX "C:/Users/1/Documents/GitHub/project1/out/install/x64-Debug")
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -36,7 +44,11 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC/targets.cmake")
     file(DIFFERENT _cmake_export_file_changed FILES
          "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC/targets.cmake"
+<<<<<<< HEAD
          "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets.cmake")
+=======
+         "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets.cmake")
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     if(_cmake_export_file_changed)
       file(GLOB _cmake_old_config_files "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC/targets-*.cmake")
       if(_cmake_old_config_files)
@@ -49,36 +61,61 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     endif()
     unset(_cmake_export_file_changed)
   endif()
+<<<<<<< HEAD
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets.cmake")
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
     file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets-debug.cmake")
+=======
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets.cmake")
+  if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/CMakeFiles/Export/baf7b64a9c1b56d368d1c4c52c93ff8a/targets-debug.cmake")
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES
+<<<<<<< HEAD
     "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/flac-config.cmake"
     "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/flac-config-version.cmake"
+=======
+    "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/flac-config.cmake"
+    "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/flac-config-version.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     )
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/FLAC" TYPE FILE FILES
+<<<<<<< HEAD
     "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/flac-config.cmake"
     "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/flac-config-version.cmake"
+=======
+    "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/flac-config.cmake"
+    "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/flac-config-version.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     )
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
+<<<<<<< HEAD
   include("C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/src/cmake_install.cmake")
   include("C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/microbench/cmake_install.cmake")
+=======
+  include("C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/src/cmake_install.cmake")
+  include("C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/microbench/cmake_install.cmake")
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
+<<<<<<< HEAD
   file(WRITE "C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/flac-build/install_local_manifest.txt"
+=======
+  file(WRITE "C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/flac-build/install_local_manifest.txt"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

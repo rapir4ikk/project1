@@ -34,7 +34,11 @@ include CMakeFiles\rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
+<<<<<<< HEAD
 cmake_ninja_workdir = C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild\
+=======
+cmake_ninja_workdir = C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild\
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 #############################################
 # Utility command for vorbis-populate
@@ -46,7 +50,11 @@ build vorbis-populate: phony CMakeFiles\vorbis-populate CMakeFiles\vorbis-popula
 # Utility command for edit_cache
 
 build CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -57,7 +65,11 @@ build edit_cache: phony CMakeFiles\edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild -BC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild -BC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -75,7 +87,11 @@ build CMakeFiles\vorbis-populate | ${cmake_ninja_workdir}CMakeFiles\vorbis-popul
 # Custom command for CMakeFiles\vorbis-populate-complete
 
 build CMakeFiles\vorbis-populate-complete vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-done | ${cmake_ninja_workdir}CMakeFiles\vorbis-populate-complete ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-done: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-test
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Completed 'vorbis-populate'
   restat = 1
 
@@ -84,7 +100,11 @@ build CMakeFiles\vorbis-populate-complete vorbis-populate-prefix\src\vorbis-popu
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No build step for 'vorbis-populate'
   restat = 1
 
@@ -93,7 +113,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build | $
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure: CUSTOM_COMMAND vorbis-populate-prefix\tmp\vorbis-populate-cfgcmd.txt vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No configure step for 'vorbis-populate'
   restat = 1
 
@@ -102,7 +126,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-configure
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-gitinfo.txt vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing download step (git clone) for 'vorbis-populate'
   pool = console
   restat = 1
@@ -112,7 +140,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download 
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-build
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No install step for 'vorbis-populate'
   restat = 1
 
@@ -121,7 +153,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install |
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Creating directories for 'vorbis-populate'
   restat = 1
 
@@ -130,7 +166,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-mkdir | $
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch-info.txt vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DVORBIS_DIR=C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-src -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-src/tools/vorbis/PatchVorbis.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DVORBIS_DIR=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/vorbis-src -P C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-src/tools/vorbis/PatchVorbis.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing patch step for 'vorbis-populate'
   pool = console
   restat = 1
@@ -140,7 +180,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-patch | $
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-test
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-test | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-test: CUSTOM_COMMAND vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-install
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No test step for 'vorbis-populate'
   restat = 1
 
@@ -149,7 +193,11 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-test | ${
 # Custom command for vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update
 
 build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update | ${cmake_ninja_workdir}vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update: CUSTOM_COMMAND vorbis-populate-prefix\tmp\vorbis-populate-gitupdate.cmake vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update-info.txt vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-download
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitupdate.cmake"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\vorbis-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/tmp/vorbis-populate-gitupdate.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing update step for 'vorbis-populate'
   pool = console
 
@@ -162,14 +210,22 @@ build vorbis-populate-prefix\src\vorbis-populate-stamp\vorbis-populate-update | 
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build codegen: phony
 
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/vorbis-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build all: phony vorbis-populate
 
@@ -180,7 +236,11 @@ build all: phony vorbis-populate
 #############################################
 # Re-run CMake if any of its inputs changed.
 
+<<<<<<< HEAD
 build build.ninja C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt vorbis-populate-prefix\tmp\vorbis-populate-mkdirs.cmake
+=======
+build build.ninja C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\vorbis-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt vorbis-populate-prefix\tmp\vorbis-populate-mkdirs.cmake
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   pool = console
 
 

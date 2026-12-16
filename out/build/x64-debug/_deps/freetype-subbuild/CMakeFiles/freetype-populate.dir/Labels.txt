@@ -1,6 +1,7 @@
 # Target labels
  freetype-populate
 # Source files and their labels
+<<<<<<< HEAD
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete.rule
@@ -12,3 +13,16 @@ C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbu
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test.rule
 C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update.rule
+=======
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test.rule
+C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update.rule
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

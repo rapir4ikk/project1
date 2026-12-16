@@ -1,4 +1,5 @@
 # ninja log v7
+<<<<<<< HEAD
 3	78	8191421028122796	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	74e0e1e71d7fe520
 3	78	8191421028122796	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	74e0e1e71d7fe520
 4	131801	8191425459697709	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	9143daae903d6b4d
@@ -35,3 +36,50 @@
 503	587	8191446608944371	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	48ff934a27840b7f
 503	587	8191446608944371	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	48ff934a27840b7f
 503	587	8191446608944371	C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	48ff934a27840b7f
+=======
+5	52	8191127034855753	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	f0f8a8df5a26c5ea
+4	51	8191115204467409	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	1119a6c3848eadbb
+53	98	8191127035314525	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	972761c4a6c7f1cf
+52	86325	8191116067210861	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	972761c4a6c7f1cf
+5	138	8191149002741457	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	d87be6b30515c224
+138	184	8191149004491837	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	af7f8ad78ad62b6e
+86463	86509	8191116069051277	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	b01bc2a6701932ed
+185	230	8191149004946173	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	959ac1d832829805
+86509	86556	8191116069520455	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	959ac1d832829805
+230	276	8191149005414921	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d0046655783efeb8
+86556	86601	8191116069969696	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d0046655783efeb8
+276	322	8191149005873104	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	74a6fec449f5f278
+86601	86647	8191116070438435	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	74a6fec449f5f278
+322	370	8191149006348016	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	7055f6ce472b257d
+86648	86694	8191116070897199	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	7055f6ce472b257d
+370	434	8191149006976331	CMakeFiles/sfml-populate-complete	b8c61684f4037b65
+370	434	8191149006976331	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b8c61684f4037b65
+86694	86753	8191116071500668	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	f89799d1a69289c6
+86694	86753	8191116071500668	C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	f89799d1a69289c6
+5	52	8191127034855753	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	f0f8a8df5a26c5ea
+53	98	8191127035314525	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	972761c4a6c7f1cf
+5	138	8191149002741457	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	d87be6b30515c224
+138	184	8191149004491837	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	af7f8ad78ad62b6e
+185	230	8191149004946173	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	959ac1d832829805
+230	276	8191149005414921	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d0046655783efeb8
+276	322	8191149005873104	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	74a6fec449f5f278
+322	370	8191149006348016	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	7055f6ce472b257d
+370	434	8191149006976331	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	b8c61684f4037b65
+370	434	8191149006976331	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b8c61684f4037b65
+4	133	8191151757052434	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	d87be6b30515c224
+4	133	8191151757052434	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	d87be6b30515c224
+133	179	8191151758763057	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	af7f8ad78ad62b6e
+133	179	8191151758763057	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	af7f8ad78ad62b6e
+179	224	8191151759211855	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	959ac1d832829805
+179	224	8191151759211855	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	959ac1d832829805
+224	269	8191151759670628	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d0046655783efeb8
+224	269	8191151759670628	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d0046655783efeb8
+269	314	8191151760120470	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	74a6fec449f5f278
+269	314	8191151760120470	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	74a6fec449f5f278
+314	358	8191151760559294	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	7055f6ce472b257d
+314	358	8191151760559294	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	7055f6ce472b257d
+359	418	8191151761147404	CMakeFiles/sfml-populate-complete	b8c61684f4037b65
+359	418	8191151761147404	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b8c61684f4037b65
+359	418	8191151761147404	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	b8c61684f4037b65
+359	418	8191151761147404	C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	b8c61684f4037b65
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851

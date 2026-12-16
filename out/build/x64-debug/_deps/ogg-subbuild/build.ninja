@@ -34,7 +34,11 @@ include CMakeFiles\rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
+<<<<<<< HEAD
 cmake_ninja_workdir = C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild\
+=======
+cmake_ninja_workdir = C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild\
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 #############################################
 # Utility command for ogg-populate
@@ -46,7 +50,11 @@ build ogg-populate: phony CMakeFiles\ogg-populate CMakeFiles\ogg-populate-comple
 # Utility command for edit_cache
 
 build CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -57,7 +65,11 @@ build edit_cache: phony CMakeFiles\edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild -BC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild -BC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -75,7 +87,11 @@ build CMakeFiles\ogg-populate | ${cmake_ninja_workdir}CMakeFiles\ogg-populate: p
 # Custom command for CMakeFiles\ogg-populate-complete
 
 build CMakeFiles\ogg-populate-complete ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-done | ${cmake_ninja_workdir}CMakeFiles\ogg-populate-complete ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-done: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-test
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Completed 'ogg-populate'
   restat = 1
 
@@ -84,7 +100,11 @@ build CMakeFiles\ogg-populate-complete ogg-populate-prefix\src\ogg-populate-stam
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No build step for 'ogg-populate'
   restat = 1
 
@@ -93,7 +113,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build | ${cmake_ni
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure: CUSTOM_COMMAND ogg-populate-prefix\tmp\ogg-populate-cfgcmd.txt ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No configure step for 'ogg-populate'
   restat = 1
 
@@ -102,7 +126,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-configure | ${cmak
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-gitinfo.txt ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-gitclone.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing download step (git clone) for 'ogg-populate'
   pool = console
   restat = 1
@@ -112,7 +140,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download | ${cmake
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-build
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No install step for 'ogg-populate'
   restat = 1
 
@@ -121,7 +153,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install | ${cmake_
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir: CUSTOM_COMMAND
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir= -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-mkdirs.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Creating directories for 'ogg-populate'
   restat = 1
 
@@ -130,7 +166,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-mkdir | ${cmake_ni
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch-info.txt ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DOGG_DIR=C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-src -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/sfml-src/tools/ogg/PatchOgg.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DOGG_DIR=C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/ogg-src -P C:/Users/1/Documents/GitHub/project1/out/build/x64-Debug/_deps/sfml-src/tools/ogg/PatchOgg.cmake && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing patch step for 'ogg-populate'
   pool = console
   restat = 1
@@ -140,7 +180,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-patch | ${cmake_ni
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-test
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-test | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-test: CUSTOM_COMMAND ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-install
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-build && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = No test step for 'ogg-populate'
   restat = 1
 
@@ -149,7 +193,11 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-test | ${cmake_nin
 # Custom command for ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update
 
 build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update | ${cmake_ninja_workdir}ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update: CUSTOM_COMMAND ogg-populate-prefix\tmp\ogg-populate-gitupdate.cmake ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update-info.txt ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-download
+<<<<<<< HEAD
   COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-gitupdate.cmake"
+=======
+  COMMAND = C:\Windows\system32\cmd.exe /C "cd /D C:\Users\1\Documents\GitHub\project1\out\build\x64-Debug\_deps\ogg-src && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild/ogg-populate-prefix/tmp/ogg-populate-gitupdate.cmake"
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   DESC = Performing update step for 'ogg-populate'
   pool = console
 
@@ -162,14 +210,22 @@ build ogg-populate-prefix\src\ogg-populate-stamp\ogg-populate-update | ${cmake_n
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build codegen: phony
 
 # =============================================================================
 
 #############################################
+<<<<<<< HEAD
 # Folder: C:/Users/User/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild
+=======
+# Folder: C:/Users/1/Documents/GitHub/project1/out/build/x64-debug/_deps/ogg-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
 
 build all: phony ogg-populate
 
@@ -180,7 +236,11 @@ build all: phony ogg-populate
 #############################################
 # Re-run CMake if any of its inputs changed.
 
+<<<<<<< HEAD
 build build.ninja C$:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt ogg-populate-prefix\tmp\ogg-populate-mkdirs.cmake
+=======
+build build.ninja C$:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\ogg-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\PatchInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\UpdateInfo.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\cfgcmd.txt.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitclone.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\gitupdate.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\mkdirs.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake CMakeLists.txt ogg-populate-prefix\tmp\ogg-populate-mkdirs.cmake
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   pool = console
 
 

@@ -23,7 +23,11 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
+<<<<<<< HEAD
   command = "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\flac-subbuild -BC:\Users\User\Documents\GitHub\project1\out\build\x64-debug\_deps\flac-subbuild
+=======
+  command = "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\flac-subbuild -BC:\Users\1\Documents\GitHub\project1\out\build\x64-debug\_deps\flac-subbuild
+>>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
   description = Re-running CMake...
   generator = 1
 
