@@ -1,13 +1,11 @@
-﻿#include "CharacterFactory.h"
-#include "GameState.h"
-#include "NPC.h"
-#include "Paladin.h"
-#include "Player.h"
-#include "Warrior.h"
-#include "Wizard.h"
-#include "Weapon.h"
-#include "WeaponQuality.h"
-<<<<<<< HEAD
+﻿#include "Player/Player.h"
+#include "Characters/PlayerClass.h"
+#include "Items/WeaponQuality.h"
+#include "Game/GameState.h"
+#include "Characters/CharacterFactory.h"
+#include "Characters/Warrior.h"
+#include "Characters/Wizard.h"
+#include "Characters/Paladin.h"
 #include <iostream>
 #include <memory>
 #include <string>
@@ -22,40 +20,18 @@
 #include <imgui-SFML.h>
 #include <imgui.h>
 
-#include "GameEvents.h"
-#include "GameLog.h"
-#include "GameStatistics.h"
-=======
-#include <filesystem>
-#include <memory>
-#include <string>
-
-
-#include <SFML/Graphics.hpp>
-#include <imgui-SFML.h>
-#include <imgui.h>
-
-#include "GameEvents.h"
-#include "GameLog.h"
-#include "GameStatistics.h"
-
-namespace 
-{
-const char* classes[] = { "Воин", "Маг", "Паладин" };
-const char* qualities[] = { "Обычное", "Необычное", "Редкое", "Эпическое", "Легендарное" };
->>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
+#include "Game/GameEvents.h"
+#include "Game/GameLog.h"
+#include "Game/GameStatistics.h"
 
 using namespace std;
 
 int main()
 {
-<<<<<<< HEAD
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 #endif
-=======
->>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
  
     Player player;
     GameLog log;
@@ -64,11 +40,7 @@ int main()
     events.Subscribe(log);
     events.Subscribe(statistics);
 
-<<<<<<< HEAD
     sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), sf::String(L"Игра ДНД"));
-=======
-    sf::RenderWindow window(sf::VideoMode({ 1100, 740 }), "Игра ДНД");
->>>>>>> 2620f7afd42520b787873bb8ea950d9c00b73851
     window.setFramerateLimit(60);
     if (!ImGui::SFML::Init(window)) return 1;
 #ifdef _WIN32
@@ -83,17 +55,17 @@ int main()
     }
 #endif
 
-    
-    Weapon axe{ "Топор", 25, WeaponQuality::Legendary };
-    Weapon sword{ "Меч", 25, WeaponQuality::Epic };
+    //
+    //Weapon axe{ "Топор", 25, WeaponQuality::Legendary };
+    //Weapon sword{ "Меч", 25, WeaponQuality::Epic };
 
-    cout << "Сравнение топора и меча" << endl;
-    if (axe != sword)
-        cout << "Оружие разное" << endl;
-    if (axe > sword)
-        cout << "Топор сильнее меча" << endl;
-    else
-        cout << "Топор не сильнее меча" << endl;
+    //cout << "Сравнение топора и меча" << endl;
+    //if (axe != sword)
+    //    cout << "Оружие разное" << endl;
+    //if (axe > sword)
+    //    cout << "Топор сильнее меча" << endl;
+    //else
+    //    cout << "Топор не сильнее меча" << endl;
 
     GameState state = GameState::MainMenu;
     const char* classes[] = { "Воин", "Маг", "Паладин" };
@@ -133,7 +105,6 @@ int main()
         {
             ImGui::SetNextWindowSize(ImVec2(470, 520), ImGuiCond_FirstUseEver);
             ImGui::Begin("Главное меню");
-            ImGui::TextUnformatted("Версия 16.12 — исправленная");
             ImGui::TextUnformatted("Игра ДНД");
             ImGui::Separator();
             const NPC* hero = player.PeekCharacter();

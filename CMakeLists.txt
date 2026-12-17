@@ -35,29 +35,33 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(imgui_sfml)
 
-add_executable(DNDGame
-    game/Source.cpp
-    game/NPC.cpp
-    game/Evil.cpp
-    game/Warrior.cpp
-    game/Wizard.cpp
-    game/Paladin.cpp
-    game/Player.cpp
-    game/CharacterFactory.cpp
-    game/Weapon.cpp
- "game/GameLog.h" "game/GameLog.cpp" "game/GameStatistics.h" "game/GameStatistics.cpp" "game/GameEvents.h" "game/GameEvents.cpp")
-target_include_directories(DNDGame PRIVATE game)
-target_link_libraries(DNDGame PRIVATE SFML::Graphics SFML::Window SFML::System ImGui-SFML::ImGui-SFML)
+file(GLOB SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp")
+file(GLOB_RECURSE FOLDER_SOURCES CONFIGURE_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/Characters/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Items/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Player/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Game/*.cpp"
+)
+list(APPEND SOURCES ${FOLDER_SOURCES})
 
-add_executable(SceneEditor
-    scene_editor/src/main.cpp
-    scene_editor/src/Circle.cpp
-    scene_editor/src/Rectangle.cpp
- "game/GameLog.h" "game/GameLog.cpp" "game/GameStatistics.h" "game/GameStatistics.cpp" "game/GameEvents.h" "game/GameEvents.cpp")
-target_include_directories(SceneEditor PRIVATE scene_editor/src)
-target_link_libraries(SceneEditor PRIVATE SFML::Graphics SFML::Window SFML::System ImGui-SFML::ImGui-SFML)
+file(GLOB HEADERS CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.hpp" "${CMAKE_CURRENT_SOURCE_DIR}/*.h")
+file(GLOB_RECURSE FOLDER_HEADERS CONFIGURE_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/Characters/*.hpp" "${CMAKE_CURRENT_SOURCE_DIR}/Characters/*.h"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Items/*.hpp" "${CMAKE_CURRENT_SOURCE_DIR}/Items/*.h"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Player/*.hpp" "${CMAKE_CURRENT_SOURCE_DIR}/Player/*.h"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Game/*.hpp" "${CMAKE_CURRENT_SOURCE_DIR}/Game/*.h"
+)
+list(APPEND HEADERS ${FOLDER_HEADERS})
 
-if(MSVC)
-    target_compile_options(DNDGame PRIVATE /W4 /utf-8)
-    target_compile_options(SceneEditor PRIVATE /W4 /utf-8)
-endif()
+add_executable(${PROJECT_NAME} ${SOURCES} ${HEADERS})
+
+target_include_directories(${PROJECT_NAME} PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+target_link_libraries(${PROJECT_NAME} PRIVATE
+    SFML::Graphics
+    SFML::Window
+    SFML::System
+    ImGui-SFML::ImGui-SFML
+)
